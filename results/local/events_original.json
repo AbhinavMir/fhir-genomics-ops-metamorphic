@@ -1,0 +1,480 @@
+{
+ "name": "original",
+ "mode": "events",
+ "steps": [
+  {
+   "step": 1,
+   "event": "report",
+   "test": "SYN011-T56",
+   "patient": "SYN011",
+   "added": 125,
+   "removed": 0,
+   "golden_mismatch": 0,
+   "known_answer_wrong": 3
+  },
+  {
+   "step": 2,
+   "event": "amend",
+   "test": "SYN014-T27",
+   "patient": "SYN014",
+   "added": 1,
+   "removed": 4,
+   "golden_mismatch": 0,
+   "known_answer_wrong": 3
+  },
+  {
+   "step": 3,
+   "event": "new_patient",
+   "test": "SYN030-T57",
+   "patient": "SYN030",
+   "added": 99,
+   "removed": 0,
+   "golden_mismatch": 0,
+   "known_answer_wrong": 3
+  },
+  {
+   "step": 4,
+   "event": "amend",
+   "test": "SYN019-T37",
+   "patient": "SYN019",
+   "added": 3,
+   "removed": 1,
+   "golden_mismatch": 0,
+   "known_answer_wrong": 3
+  },
+  {
+   "step": 5,
+   "event": "report",
+   "test": "SYN022-T58",
+   "patient": "SYN022",
+   "added": 34,
+   "removed": 0,
+   "golden_mismatch": 1,
+   "known_answer_wrong": 4
+  },
+  {
+   "step": 6,
+   "event": "amend",
+   "test": "SYN007-T12",
+   "patient": "SYN007",
+   "added": 3,
+   "removed": 4,
+   "golden_mismatch": 1,
+   "known_answer_wrong": 4
+  },
+  {
+   "step": 7,
+   "event": "amend",
+   "test": "SYN012-T21",
+   "patient": "SYN012",
+   "added": 5,
+   "removed": 2,
+   "golden_mismatch": 1,
+   "known_answer_wrong": 4
+  },
+  {
+   "step": 8,
+   "event": "report",
+   "test": "SYN015-T59",
+   "patient": "SYN015",
+   "added": 25,
+   "removed": 0,
+   "golden_mismatch": 1,
+   "known_answer_wrong": 4
+  },
+  {
+   "step": 9,
+   "event": "amend",
+   "test": "SYN026-T47",
+   "patient": "SYN026",
+   "added": 4,
+   "removed": 4,
+   "golden_mismatch": 1,
+   "known_answer_wrong": 4
+  },
+  {
+   "step": 10,
+   "event": "amend",
+   "test": "SYN012-T21",
+   "patient": "SYN012",
+   "added": 4,
+   "removed": 4,
+   "golden_mismatch": 2,
+   "known_answer_wrong": 4
+  },
+  {
+   "step": 11,
+   "event": "amend",
+   "test": "SYN014-T27",
+   "patient": "SYN014",
+   "added": 3,
+   "removed": 2,
+   "golden_mismatch": 2,
+   "known_answer_wrong": 4
+  },
+  {
+   "step": 12,
+   "event": "report",
+   "test": "SYN012-T60",
+   "patient": "SYN012",
+   "added": 100,
+   "removed": 0,
+   "golden_mismatch": 2,
+   "known_answer_wrong": 4
+  },
+  {
+   "step": 13,
+   "event": "report",
+   "test": "SYN012-T61",
+   "patient": "SYN012",
+   "added": 93,
+   "removed": 0,
+   "golden_mismatch": 2,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 14,
+   "event": "report",
+   "test": "SYN023-T62",
+   "patient": "SYN023",
+   "added": 103,
+   "removed": 0,
+   "golden_mismatch": 3,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 15,
+   "event": "amend",
+   "test": "SYN006-T11",
+   "patient": "SYN006",
+   "added": 5,
+   "removed": 3,
+   "golden_mismatch": 4,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 16,
+   "event": "amend",
+   "test": "SYN024-T43",
+   "patient": "SYN024",
+   "added": 3,
+   "removed": 1,
+   "golden_mismatch": 4,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 17,
+   "event": "amend",
+   "test": "SYN012-T61",
+   "patient": "SYN012",
+   "added": 4,
+   "removed": 3,
+   "golden_mismatch": 4,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 18,
+   "event": "withdraw",
+   "test": "SYN004-T8",
+   "patient": "SYN004",
+   "added": 0,
+   "removed": 63,
+   "golden_mismatch": 6,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 19,
+   "event": "amend",
+   "test": "SYN027-T49",
+   "patient": "SYN027",
+   "added": 5,
+   "removed": 4,
+   "golden_mismatch": 6,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 20,
+   "event": "report",
+   "test": "SYN005-T63",
+   "patient": "SYN005",
+   "added": 126,
+   "removed": 0,
+   "golden_mismatch": 6,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 21,
+   "event": "amend",
+   "test": "SYN018-T36",
+   "patient": "SYN018",
+   "added": 4,
+   "removed": 5,
+   "golden_mismatch": 7,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 22,
+   "event": "report",
+   "test": "SYN011-T64",
+   "patient": "SYN011",
+   "added": 70,
+   "removed": 0,
+   "golden_mismatch": 7,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 23,
+   "event": "report",
+   "test": "SYN001-T65",
+   "patient": "SYN001",
+   "added": 119,
+   "removed": 0,
+   "golden_mismatch": 7,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 24,
+   "event": "report",
+   "test": "SYN022-T66",
+   "patient": "SYN022",
+   "added": 84,
+   "removed": 0,
+   "golden_mismatch": 7,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 25,
+   "event": "amend",
+   "test": "SYN028-T52",
+   "patient": "SYN028",
+   "added": 5,
+   "removed": 1,
+   "golden_mismatch": 7,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 26,
+   "event": "amend",
+   "test": "SYN017-T34",
+   "patient": "SYN017",
+   "added": 1,
+   "removed": 1,
+   "golden_mismatch": 7,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 27,
+   "event": "report",
+   "test": "SYN005-T67",
+   "patient": "SYN005",
+   "added": 98,
+   "removed": 0,
+   "golden_mismatch": 7,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 28,
+   "event": "amend",
+   "test": "SYN022-T58",
+   "patient": "SYN022",
+   "added": 3,
+   "removed": 4,
+   "golden_mismatch": 7,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 29,
+   "event": "amend",
+   "test": "SYN014-T26",
+   "patient": "SYN014",
+   "added": 1,
+   "removed": 4,
+   "golden_mismatch": 7,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 30,
+   "event": "amend",
+   "test": "SYN028-T51",
+   "patient": "SYN028",
+   "added": 1,
+   "removed": 1,
+   "golden_mismatch": 7,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 31,
+   "event": "withdraw",
+   "test": "SYN019-T38",
+   "patient": "SYN019",
+   "added": 0,
+   "removed": 85,
+   "golden_mismatch": 9,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 32,
+   "event": "amend",
+   "test": "SYN016-T31",
+   "patient": "SYN016",
+   "added": 5,
+   "removed": 3,
+   "golden_mismatch": 9,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 33,
+   "event": "new_patient",
+   "test": "SYN031-T68",
+   "patient": "SYN031",
+   "added": 96,
+   "removed": 0,
+   "golden_mismatch": 9,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 34,
+   "event": "withdraw",
+   "test": "SYN012-T22",
+   "patient": "SYN012",
+   "added": 0,
+   "removed": 101,
+   "golden_mismatch": 9,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 35,
+   "event": "report",
+   "test": "SYN027-T69",
+   "patient": "SYN027",
+   "added": 88,
+   "removed": 0,
+   "golden_mismatch": 9,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 36,
+   "event": "amend",
+   "test": "SYN010-T18",
+   "patient": "SYN010",
+   "added": 4,
+   "removed": 3,
+   "golden_mismatch": 9,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 37,
+   "event": "report",
+   "test": "SYN027-T70",
+   "patient": "SYN027",
+   "added": 84,
+   "removed": 0,
+   "golden_mismatch": 9,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 38,
+   "event": "amend",
+   "test": "SYN000-T1",
+   "patient": "SYN000",
+   "added": 3,
+   "removed": 2,
+   "golden_mismatch": 10,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 39,
+   "event": "amend",
+   "test": "SYN010-T17",
+   "patient": "SYN010",
+   "added": 4,
+   "removed": 5,
+   "golden_mismatch": 10,
+   "known_answer_wrong": 5
+  },
+  {
+   "step": 40,
+   "event": "withdraw",
+   "test": "SYN021-T40",
+   "patient": "SYN021",
+   "added": 0,
+   "removed": 59,
+   "golden_mismatch": 13,
+   "known_answer_wrong": 5
+  }
+ ],
+ "evolution": {
+  "E1-other-patients-unchanged": {
+   "pass": 40,
+   "fail": 0
+  },
+  "E2-answer-delta": {
+   "pass": 40,
+   "fail": 0
+  },
+  "E3-other-test-unchanged": {
+   "pass": 32,
+   "fail": 0
+  },
+  "E4-metadata-follows-state": {
+   "pass": 40,
+   "fail": 0
+  },
+  "E5-withdrawn-test-empty": {
+   "pass": 4,
+   "fail": 0
+  }
+ },
+ "relations_after": {
+  "MR01-partition": {
+   "pass": 30
+  },
+  "MR02-subrange": {
+   "pass": 10
+  },
+  "MR03-build-equivalence": {
+   "pass": 10
+  },
+  "MR04-multi-range": {
+   "pass": 20
+  },
+  "MR05-presence-flag": {
+   "pass": 10
+  },
+  "MR06a-test-id-union": {
+   "pass": 10
+  },
+  "MR06b-source-class": {
+   "pass": 10
+  },
+  "MR06c-date-split": {
+   "pass": 10
+  },
+  "MR10-point-range": {
+   "pass": 20
+  },
+  "MR11-point-other-build": {
+   "pass": 20
+  },
+  "MR12-wrong-build-number": {
+   "fail": 20
+  },
+  "MR13a-whitespace": {
+   "pass": 10
+  },
+  "MR13b-lowercase-accession": {
+   "fail": 10
+  },
+  "MR14-repeat": {
+   "pass": 10
+  },
+  "MR34-span": {
+   "pass": 17
+  },
+  "MR35-returned-variant-overlaps": {
+   "fail": 8,
+   "pass": 32
+  }
+ },
+ "panel_size": 100
+}

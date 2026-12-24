@@ -1,0 +1,6 @@
+{"url": "/subject-operations/genotype-operations/$find-subject-haplotypes?genes=CYP2C19&subject=L2345", "status": 500, "seconds": 0.84, "date": "2026-11-20"}
+{"url": "/subject-operations/genotype-operations/$find-subject-haplotypes?genes=CYP2D6&subject=L2345", "status": 500, "seconds": 0.78, "date": "2026-11-20"}
+{"url": "/subject-operations/genotype-operations/$find-subject-structural-intersecting-variants?includeVariants=true&ranges=NC_000022.10:42522500-42524656&subject=ABC456", "status": 500, "seconds": 1.85, "date": "2026-11-20"}
+{"url": "/subject-operations/genotype-operations/$find-subject-structural-intersecting-variants?includeVariants=true&ranges=NC_000022.10:42522500-42526812&subject=ABC456", "status": 500, "seconds": 1.77, "date": "2026-11-20"}
+{"url": "/subject-operations/genotype-operations/$find-subject-structural-intersecting-variants?includeVariants=true&ranges=NC_000022.10:42523578-42525734&subject=ABC456", "status": 500, "seconds": 2.07, "date": "2026-11-20"}
+{"url": "/subject-operations/genotype-operations/$find-subject-structural-intersecting-variants?includeVariants=true&ranges=NC_000022.10:42524656-42526812&subject=ABC456", "status": 500, "seconds": 1.82, "date": "2026-11-20"}

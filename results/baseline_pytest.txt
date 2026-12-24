@@ -1,0 +1,48 @@
+..............FF...FFF..FF..FFFF.FFFF..FFFF.FF.......................... [ 66%]
+....................................                                     [100%]
+=================================== FAILURES ===================================
+<repo>/upstream/genomics-operations/tests/utilities.py:174: AssertionError
+<repo>/upstream/genomics-operations/tests/utilities.py:174: AssertionError
+<repo>/upstream/genomics-operations/tests/utilities.py:174: AssertionError
+<repo>/upstream/genomics-operations/tests/utilities.py:174: AssertionError
+<repo>/upstream/genomics-operations/tests/utilities.py:174: AssertionError
+<repo>/upstream/genomics-operations/tests/utilities.py:174: AssertionError
+<repo>/upstream/genomics-operations/tests/utilities.py:174: AssertionError
+<repo>/upstream/genomics-operations/tests/utilities.py:174: AssertionError
+<repo>/upstream/genomics-operations/tests/utilities.py:174: AssertionError
+<repo>/upstream/genomics-operations/tests/utilities.py:174: AssertionError
+<repo>/upstream/genomics-operations/tests/utilities.py:174: AssertionError
+<repo>/.venv/lib/python3.11/site-packages/requests/models.py:975: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+<repo>/upstream/genomics-operations/tests/utilities.py:174: AssertionError
+<repo>/upstream/genomics-operations/tests/utilities.py:174: AssertionError
+<repo>/upstream/genomics-operations/tests/utilities.py:174: AssertionError
+<repo>/upstream/genomics-operations/tests/utilities.py:174: AssertionError
+<repo>/upstream/genomics-operations/tests/utilities.py:174: AssertionError
+<repo>/upstream/genomics-operations/tests/utilities.py:174: AssertionError
+<repo>/upstream/genomics-operations/tests/utilities.py:174: AssertionError
+<repo>/upstream/genomics-operations/tests/utilities.py:174: AssertionError
+<repo>/.venv/lib/python3.11/site-packages/requests/models.py:975: requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+- generated xml file: <repo>/results/baseline_junit.xml -
+=========================== short test summary info ============================
+FAILED tests/integration_tests/test_population_genotype_operations.py::test_population_specific_variants_1
+FAILED tests/integration_tests/test_population_genotype_operations.py::test_population_specific_variants_2
+FAILED tests/integration_tests/test_population_genotype_operations.py::test_population_structural_intersecting_variants_1
+FAILED tests/integration_tests/test_population_genotype_operations.py::test_population_structural_intersecting_variants_2
+FAILED tests/integration_tests/test_population_genotype_operations.py::test_population_structural_intersecting_variants_3
+FAILED tests/integration_tests/test_population_genotype_operations.py::test_population_structural_subsuming_variants_1
+FAILED tests/integration_tests/test_population_genotype_operations.py::test_population_structural_subsuming_variants_2
+FAILED tests/integration_tests/test_population_genotype_operations.py::test_population_specific_haplotypes_1
+FAILED tests/integration_tests/test_population_genotype_operations.py::test_population_specific_haplotypes_2
+FAILED tests/integration_tests/test_population_genotype_operations.py::test_population_specific_haplotypes_3
+FAILED tests/integration_tests/test_population_genotype_operations.py::test_population_specific_haplotypes_4
+FAILED tests/integration_tests/test_population_phenotype_operations.py::test_find_population_tx_implications_2
+FAILED tests/integration_tests/test_population_phenotype_operations.py::test_find_population_tx_implications_3
+FAILED tests/integration_tests/test_population_phenotype_operations.py::test_find_population_tx_implications_4
+FAILED tests/integration_tests/test_population_phenotype_operations.py::test_find_population_tx_implications_5
+FAILED tests/integration_tests/test_population_phenotype_operations.py::test_find_population_dx_implications_1
+FAILED tests/integration_tests/test_population_phenotype_operations.py::test_find_population_dx_implications_2
+FAILED tests/integration_tests/test_population_phenotype_operations.py::test_find_population_dx_implications_3
+FAILED tests/integration_tests/test_population_phenotype_operations.py::test_find_population_dx_implications_4
+FAILED tests/integration_tests/test_population_phenotype_operations.py::test_find_population_molecular_consequences_1
+FAILED tests/integration_tests/test_population_phenotype_operations.py::test_find_population_molecular_consequences_2
+21 failed, 87 passed in 387.83s (0:06:27)

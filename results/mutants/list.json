@@ -1,0 +1,1724 @@
+[
+ {
+  "id": "A001",
+  "file": "app/endpoints.py",
+  "line": 22,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A002",
+  "file": "app/endpoints.py",
+  "line": 33,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A003",
+  "file": "app/endpoints.py",
+  "line": 38,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A004",
+  "file": "app/endpoints.py",
+  "line": 43,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A005",
+  "file": "app/endpoints.py",
+  "line": 170,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A006",
+  "file": "app/endpoints.py",
+  "line": 92,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A007",
+  "file": "app/endpoints.py",
+  "line": 128,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A008",
+  "file": "app/endpoints.py",
+  "line": 30,
+  "operator": "mongo",
+  "change": "$eq -> $ne"
+ },
+ {
+  "id": "A009",
+  "file": "app/endpoints.py",
+  "line": 92,
+  "operator": "ror",
+  "change": "IsNot -> Is"
+ },
+ {
+  "id": "A010",
+  "file": "app/endpoints.py",
+  "line": 129,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A011",
+  "file": "app/endpoints.py",
+  "line": 35,
+  "operator": "mongo",
+  "change": "$in -> $nin"
+ },
+ {
+  "id": "A012",
+  "file": "app/endpoints.py",
+  "line": 40,
+  "operator": "mongo",
+  "change": "$in -> $nin"
+ },
+ {
+  "id": "A013",
+  "file": "app/endpoints.py",
+  "line": 45,
+  "operator": "mongo",
+  "change": "$eq -> $ne"
+ },
+ {
+  "id": "A014",
+  "file": "app/endpoints.py",
+  "line": 73,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A015",
+  "file": "app/endpoints.py",
+  "line": 110,
+  "operator": "mongo",
+  "change": "$in -> $nin"
+ },
+ {
+  "id": "A016",
+  "file": "app/endpoints.py",
+  "line": 138,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A017",
+  "file": "app/endpoints.py",
+  "line": 147,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A018",
+  "file": "app/endpoints.py",
+  "line": 76,
+  "operator": "mongo",
+  "change": "$or -> $and"
+ },
+ {
+  "id": "A019",
+  "file": "app/endpoints.py",
+  "line": 159,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A020",
+  "file": "app/endpoints.py",
+  "line": 74,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A021",
+  "file": "app/endpoints.py",
+  "line": 75,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A022",
+  "file": "app/endpoints.py",
+  "line": 75,
+  "operator": "mongo",
+  "change": "$gte -> $gt"
+ },
+ {
+  "id": "A023",
+  "file": "app/endpoints.py",
+  "line": 76,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A024",
+  "file": "app/endpoints.py",
+  "line": 90,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A025",
+  "file": "app/endpoints.py",
+  "line": 90,
+  "operator": "mongo",
+  "change": "$eq -> $ne"
+ },
+ {
+  "id": "A026",
+  "file": "app/endpoints.py",
+  "line": 154,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A027",
+  "file": "app/endpoints.py",
+  "line": 75,
+  "operator": "const+",
+  "change": "1 -> 2"
+ },
+ {
+  "id": "A028",
+  "file": "app/endpoints.py",
+  "line": 75,
+  "operator": "const-",
+  "change": "1 -> 0"
+ },
+ {
+  "id": "A029",
+  "file": "app/endpoints.py",
+  "line": 78,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A030",
+  "file": "app/endpoints.py",
+  "line": 84,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A031",
+  "file": "app/endpoints.py",
+  "line": 93,
+  "operator": "mongo",
+  "change": "$or -> $and"
+ },
+ {
+  "id": "A032",
+  "file": "app/endpoints.py",
+  "line": 95,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A033",
+  "file": "app/endpoints.py",
+  "line": 101,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A034",
+  "file": "app/endpoints.py",
+  "line": 154,
+  "operator": "lcr",
+  "change": "And -> Or"
+ },
+ {
+  "id": "A035",
+  "file": "app/endpoints.py",
+  "line": 93,
+  "operator": "const+",
+  "change": "2 -> 3"
+ },
+ {
+  "id": "A036",
+  "file": "app/endpoints.py",
+  "line": 93,
+  "operator": "const-",
+  "change": "2 -> 1"
+ },
+ {
+  "id": "A037",
+  "file": "app/endpoints.py",
+  "line": 154,
+  "operator": "ror",
+  "change": "In -> NotIn"
+ },
+ {
+  "id": "A038",
+  "file": "app/endpoints.py",
+  "line": 154,
+  "operator": "ror",
+  "change": "In -> NotIn"
+ },
+ {
+  "id": "A039",
+  "file": "app/endpoints.py",
+  "line": 93,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A040",
+  "file": "app/endpoints.py",
+  "line": 79,
+  "operator": "mongo",
+  "change": "$lte -> $lt"
+ },
+ {
+  "id": "A041",
+  "file": "app/endpoints.py",
+  "line": 80,
+  "operator": "mongo",
+  "change": "$gt -> $gte"
+ },
+ {
+  "id": "A042",
+  "file": "app/endpoints.py",
+  "line": 85,
+  "operator": "mongo",
+  "change": "$gte -> $gt"
+ },
+ {
+  "id": "A043",
+  "file": "app/endpoints.py",
+  "line": 86,
+  "operator": "mongo",
+  "change": "$lt -> $lte"
+ },
+ {
+  "id": "A044",
+  "file": "app/endpoints.py",
+  "line": 96,
+  "operator": "mongo",
+  "change": "$lte -> $lt"
+ },
+ {
+  "id": "A045",
+  "file": "app/endpoints.py",
+  "line": 97,
+  "operator": "mongo",
+  "change": "$gt -> $gte"
+ },
+ {
+  "id": "A046",
+  "file": "app/endpoints.py",
+  "line": 102,
+  "operator": "mongo",
+  "change": "$gte -> $gt"
+ },
+ {
+  "id": "A047",
+  "file": "app/endpoints.py",
+  "line": 103,
+  "operator": "mongo",
+  "change": "$lt -> $lte"
+ },
+ {
+  "id": "A048",
+  "file": "app/endpoints.py",
+  "line": 303,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A049",
+  "file": "app/endpoints.py",
+  "line": 314,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A050",
+  "file": "app/endpoints.py",
+  "line": 319,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A051",
+  "file": "app/endpoints.py",
+  "line": 324,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A052",
+  "file": "app/endpoints.py",
+  "line": 430,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A053",
+  "file": "app/endpoints.py",
+  "line": 373,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A054",
+  "file": "app/endpoints.py",
+  "line": 409,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A055",
+  "file": "app/endpoints.py",
+  "line": 311,
+  "operator": "mongo",
+  "change": "$eq -> $ne"
+ },
+ {
+  "id": "A056",
+  "file": "app/endpoints.py",
+  "line": 373,
+  "operator": "ror",
+  "change": "IsNot -> Is"
+ },
+ {
+  "id": "A057",
+  "file": "app/endpoints.py",
+  "line": 410,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A058",
+  "file": "app/endpoints.py",
+  "line": 316,
+  "operator": "mongo",
+  "change": "$in -> $nin"
+ },
+ {
+  "id": "A059",
+  "file": "app/endpoints.py",
+  "line": 321,
+  "operator": "mongo",
+  "change": "$in -> $nin"
+ },
+ {
+  "id": "A060",
+  "file": "app/endpoints.py",
+  "line": 326,
+  "operator": "mongo",
+  "change": "$eq -> $ne"
+ },
+ {
+  "id": "A061",
+  "file": "app/endpoints.py",
+  "line": 354,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A062",
+  "file": "app/endpoints.py",
+  "line": 391,
+  "operator": "mongo",
+  "change": "$in -> $nin"
+ },
+ {
+  "id": "A063",
+  "file": "app/endpoints.py",
+  "line": 419,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A064",
+  "file": "app/endpoints.py",
+  "line": 357,
+  "operator": "mongo",
+  "change": "$or -> $and"
+ },
+ {
+  "id": "A065",
+  "file": "app/endpoints.py",
+  "line": 355,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A066",
+  "file": "app/endpoints.py",
+  "line": 355,
+  "operator": "mongo",
+  "change": "$ne -> $eq"
+ },
+ {
+  "id": "A067",
+  "file": "app/endpoints.py",
+  "line": 356,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A068",
+  "file": "app/endpoints.py",
+  "line": 356,
+  "operator": "mongo",
+  "change": "$ne -> $eq"
+ },
+ {
+  "id": "A069",
+  "file": "app/endpoints.py",
+  "line": 357,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A070",
+  "file": "app/endpoints.py",
+  "line": 371,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A071",
+  "file": "app/endpoints.py",
+  "line": 371,
+  "operator": "mongo",
+  "change": "$eq -> $ne"
+ },
+ {
+  "id": "A072",
+  "file": "app/endpoints.py",
+  "line": 359,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A073",
+  "file": "app/endpoints.py",
+  "line": 365,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A074",
+  "file": "app/endpoints.py",
+  "line": 374,
+  "operator": "mongo",
+  "change": "$or -> $and"
+ },
+ {
+  "id": "A075",
+  "file": "app/endpoints.py",
+  "line": 376,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A076",
+  "file": "app/endpoints.py",
+  "line": 382,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A077",
+  "file": "app/endpoints.py",
+  "line": 374,
+  "operator": "const+",
+  "change": "2 -> 3"
+ },
+ {
+  "id": "A078",
+  "file": "app/endpoints.py",
+  "line": 374,
+  "operator": "const-",
+  "change": "2 -> 1"
+ },
+ {
+  "id": "A079",
+  "file": "app/endpoints.py",
+  "line": 374,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A080",
+  "file": "app/endpoints.py",
+  "line": 360,
+  "operator": "mongo",
+  "change": "$lte -> $lt"
+ },
+ {
+  "id": "A081",
+  "file": "app/endpoints.py",
+  "line": 361,
+  "operator": "mongo",
+  "change": "$gt -> $gte"
+ },
+ {
+  "id": "A082",
+  "file": "app/endpoints.py",
+  "line": 366,
+  "operator": "mongo",
+  "change": "$gte -> $gt"
+ },
+ {
+  "id": "A083",
+  "file": "app/endpoints.py",
+  "line": 367,
+  "operator": "mongo",
+  "change": "$lt -> $lte"
+ },
+ {
+  "id": "A084",
+  "file": "app/endpoints.py",
+  "line": 377,
+  "operator": "mongo",
+  "change": "$lte -> $lt"
+ },
+ {
+  "id": "A085",
+  "file": "app/endpoints.py",
+  "line": 378,
+  "operator": "mongo",
+  "change": "$gt -> $gte"
+ },
+ {
+  "id": "A086",
+  "file": "app/endpoints.py",
+  "line": 383,
+  "operator": "mongo",
+  "change": "$gte -> $gt"
+ },
+ {
+  "id": "A087",
+  "file": "app/endpoints.py",
+  "line": 384,
+  "operator": "mongo",
+  "change": "$lt -> $lte"
+ },
+ {
+  "id": "A088",
+  "file": "app/endpoints.py",
+  "line": 451,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A089",
+  "file": "app/endpoints.py",
+  "line": 462,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A090",
+  "file": "app/endpoints.py",
+  "line": 467,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A091",
+  "file": "app/endpoints.py",
+  "line": 472,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A092",
+  "file": "app/endpoints.py",
+  "line": 561,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A093",
+  "file": "app/endpoints.py",
+  "line": 512,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A094",
+  "file": "app/endpoints.py",
+  "line": 540,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A095",
+  "file": "app/endpoints.py",
+  "line": 459,
+  "operator": "mongo",
+  "change": "$eq -> $ne"
+ },
+ {
+  "id": "A096",
+  "file": "app/endpoints.py",
+  "line": 512,
+  "operator": "ror",
+  "change": "IsNot -> Is"
+ },
+ {
+  "id": "A097",
+  "file": "app/endpoints.py",
+  "line": 541,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A098",
+  "file": "app/endpoints.py",
+  "line": 464,
+  "operator": "mongo",
+  "change": "$in -> $nin"
+ },
+ {
+  "id": "A099",
+  "file": "app/endpoints.py",
+  "line": 469,
+  "operator": "mongo",
+  "change": "$in -> $nin"
+ },
+ {
+  "id": "A100",
+  "file": "app/endpoints.py",
+  "line": 474,
+  "operator": "mongo",
+  "change": "$eq -> $ne"
+ },
+ {
+  "id": "A101",
+  "file": "app/endpoints.py",
+  "line": 502,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A102",
+  "file": "app/endpoints.py",
+  "line": 522,
+  "operator": "mongo",
+  "change": "$in -> $nin"
+ },
+ {
+  "id": "A103",
+  "file": "app/endpoints.py",
+  "line": 550,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A104",
+  "file": "app/endpoints.py",
+  "line": 505,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A105",
+  "file": "app/endpoints.py",
+  "line": 503,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A106",
+  "file": "app/endpoints.py",
+  "line": 503,
+  "operator": "mongo",
+  "change": "$ne -> $eq"
+ },
+ {
+  "id": "A107",
+  "file": "app/endpoints.py",
+  "line": 504,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A108",
+  "file": "app/endpoints.py",
+  "line": 504,
+  "operator": "mongo",
+  "change": "$ne -> $eq"
+ },
+ {
+  "id": "A109",
+  "file": "app/endpoints.py",
+  "line": 505,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A110",
+  "file": "app/endpoints.py",
+  "line": 510,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A111",
+  "file": "app/endpoints.py",
+  "line": 510,
+  "operator": "mongo",
+  "change": "$eq -> $ne"
+ },
+ {
+  "id": "A112",
+  "file": "app/endpoints.py",
+  "line": 513,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A113",
+  "file": "app/endpoints.py",
+  "line": 506,
+  "operator": "mongo",
+  "change": "$lte -> $lt"
+ },
+ {
+  "id": "A114",
+  "file": "app/endpoints.py",
+  "line": 507,
+  "operator": "mongo",
+  "change": "$gte -> $gt"
+ },
+ {
+  "id": "A115",
+  "file": "app/endpoints.py",
+  "line": 513,
+  "operator": "const+",
+  "change": "2 -> 3"
+ },
+ {
+  "id": "A116",
+  "file": "app/endpoints.py",
+  "line": 513,
+  "operator": "const-",
+  "change": "2 -> 1"
+ },
+ {
+  "id": "A117",
+  "file": "app/endpoints.py",
+  "line": 515,
+  "operator": "mongo",
+  "change": "$lte -> $lt"
+ },
+ {
+  "id": "A118",
+  "file": "app/endpoints.py",
+  "line": 516,
+  "operator": "mongo",
+  "change": "$gte -> $gt"
+ },
+ {
+  "id": "A119",
+  "file": "app/endpoints.py",
+  "line": 513,
+  "operator": "mongo",
+  "change": "$and -> $or"
+ },
+ {
+  "id": "A120",
+  "file": "app/common.py",
+  "line": 52,
+  "operator": "aor",
+  "change": "Add -> Sub"
+ },
+ {
+  "id": "A121",
+  "file": "app/common.py",
+  "line": 54,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A122",
+  "file": "app/common.py",
+  "line": 52,
+  "operator": "aor",
+  "change": "Add -> Sub"
+ },
+ {
+  "id": "A123",
+  "file": "app/common.py",
+  "line": 54,
+  "operator": "ror",
+  "change": "NotIn -> In"
+ },
+ {
+  "id": "A124",
+  "file": "app/common.py",
+  "line": 357,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A125",
+  "file": "app/common.py",
+  "line": 362,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A126",
+  "file": "app/common.py",
+  "line": 357,
+  "operator": "ror",
+  "change": "Is -> IsNot"
+ },
+ {
+  "id": "A127",
+  "file": "app/common.py",
+  "line": 362,
+  "operator": "ror",
+  "change": "Gt -> GtE"
+ },
+ {
+  "id": "A128",
+  "file": "app/common.py",
+  "line": 354,
+  "operator": "const+",
+  "change": "0 -> 1"
+ },
+ {
+  "id": "A129",
+  "file": "app/common.py",
+  "line": 354,
+  "operator": "const-",
+  "change": "0 -> -1"
+ },
+ {
+  "id": "A130",
+  "file": "app/common.py",
+  "line": 358,
+  "operator": "const+",
+  "change": "400 -> 401"
+ },
+ {
+  "id": "A131",
+  "file": "app/common.py",
+  "line": 358,
+  "operator": "const-",
+  "change": "400 -> 399"
+ },
+ {
+  "id": "A132",
+  "file": "app/common.py",
+  "line": 362,
+  "operator": "const+",
+  "change": "0 -> 1"
+ },
+ {
+  "id": "A133",
+  "file": "app/common.py",
+  "line": 362,
+  "operator": "const-",
+  "change": "0 -> -1"
+ },
+ {
+  "id": "A134",
+  "file": "app/common.py",
+  "line": 362,
+  "operator": "const+",
+  "change": "1 -> 2"
+ },
+ {
+  "id": "A135",
+  "file": "app/common.py",
+  "line": 362,
+  "operator": "const-",
+  "change": "1 -> 0"
+ },
+ {
+  "id": "A136",
+  "file": "app/common.py",
+  "line": 363,
+  "operator": "const+",
+  "change": "400 -> 401"
+ },
+ {
+  "id": "A137",
+  "file": "app/common.py",
+  "line": 363,
+  "operator": "const-",
+  "change": "400 -> 399"
+ },
+ {
+  "id": "A138",
+  "file": "app/common.py",
+  "line": 366,
+  "operator": "const+",
+  "change": "0 -> 1"
+ },
+ {
+  "id": "A139",
+  "file": "app/common.py",
+  "line": 366,
+  "operator": "const-",
+  "change": "0 -> -1"
+ },
+ {
+  "id": "A140",
+  "file": "app/common.py",
+  "line": 366,
+  "operator": "const+",
+  "change": "1 -> 2"
+ },
+ {
+  "id": "A141",
+  "file": "app/common.py",
+  "line": 366,
+  "operator": "const-",
+  "change": "1 -> 0"
+ },
+ {
+  "id": "A142",
+  "file": "app/common.py",
+  "line": 360,
+  "operator": "const+",
+  "change": "1 -> 2"
+ },
+ {
+  "id": "A143",
+  "file": "app/common.py",
+  "line": 360,
+  "operator": "const-",
+  "change": "1 -> 0"
+ },
+ {
+  "id": "A144",
+  "file": "app/common.py",
+  "line": 363,
+  "operator": "const+",
+  "change": "0 -> 1"
+ },
+ {
+  "id": "A145",
+  "file": "app/common.py",
+  "line": 363,
+  "operator": "const-",
+  "change": "0 -> -1"
+ },
+ {
+  "id": "A146",
+  "file": "app/common.py",
+  "line": 363,
+  "operator": "const+",
+  "change": "1 -> 2"
+ },
+ {
+  "id": "A147",
+  "file": "app/common.py",
+  "line": 363,
+  "operator": "const-",
+  "change": "1 -> 0"
+ },
+ {
+  "id": "A148",
+  "file": "app/common.py",
+  "line": 375,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A149",
+  "file": "app/common.py",
+  "line": 375,
+  "operator": "ror",
+  "change": "IsNot -> Is"
+ },
+ {
+  "id": "A150",
+  "file": "app/common.py",
+  "line": 458,
+  "operator": "const+",
+  "change": "2 -> 3"
+ },
+ {
+  "id": "A151",
+  "file": "app/common.py",
+  "line": 458,
+  "operator": "const-",
+  "change": "2 -> 1"
+ },
+ {
+  "id": "A152",
+  "file": "app/common.py",
+  "line": 461,
+  "operator": "const+",
+  "change": "2 -> 3"
+ },
+ {
+  "id": "A153",
+  "file": "app/common.py",
+  "line": 461,
+  "operator": "const-",
+  "change": "2 -> 1"
+ },
+ {
+  "id": "A154",
+  "file": "app/common.py",
+  "line": 469,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A155",
+  "file": "app/common.py",
+  "line": 469,
+  "operator": "ror",
+  "change": "NotIn -> In"
+ },
+ {
+  "id": "A156",
+  "file": "app/common.py",
+  "line": 470,
+  "operator": "const+",
+  "change": "400 -> 401"
+ },
+ {
+  "id": "A157",
+  "file": "app/common.py",
+  "line": 470,
+  "operator": "const-",
+  "change": "400 -> 399"
+ },
+ {
+  "id": "A158",
+  "file": "app/common.py",
+  "line": 487,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A159",
+  "file": "app/common.py",
+  "line": 491,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A160",
+  "file": "app/common.py",
+  "line": 518,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A161",
+  "file": "app/common.py",
+  "line": 532,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A162",
+  "file": "app/common.py",
+  "line": 532,
+  "operator": "lcr",
+  "change": "Or -> And"
+ },
+ {
+  "id": "A163",
+  "file": "app/common.py",
+  "line": 535,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A164",
+  "file": "app/common.py",
+  "line": 532,
+  "operator": "ror",
+  "change": "Is -> IsNot"
+ },
+ {
+  "id": "A165",
+  "file": "app/common.py",
+  "line": 535,
+  "operator": "ror",
+  "change": "Is -> IsNot"
+ },
+ {
+  "id": "A166",
+  "file": "app/common.py",
+  "line": 536,
+  "operator": "const+",
+  "change": "422 -> 423"
+ },
+ {
+  "id": "A167",
+  "file": "app/common.py",
+  "line": 536,
+  "operator": "const-",
+  "change": "422 -> 421"
+ },
+ {
+  "id": "A168",
+  "file": "app/common.py",
+  "line": 993,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A169",
+  "file": "app/common.py",
+  "line": 1000,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A170",
+  "file": "app/common.py",
+  "line": 1000,
+  "operator": "ror",
+  "change": "Eq -> NotEq"
+ },
+ {
+  "id": "A171",
+  "file": "app/common.py",
+  "line": 1004,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A172",
+  "file": "app/common.py",
+  "line": 1009,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A173",
+  "file": "app/common.py",
+  "line": 1013,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A174",
+  "file": "app/common.py",
+  "line": 1019,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A175",
+  "file": "app/common.py",
+  "line": 1004,
+  "operator": "lcr",
+  "change": "Or -> And"
+ },
+ {
+  "id": "A176",
+  "file": "app/common.py",
+  "line": 1009,
+  "operator": "lcr",
+  "change": "Or -> And"
+ },
+ {
+  "id": "A177",
+  "file": "app/common.py",
+  "line": 1013,
+  "operator": "ror",
+  "change": "Gt -> GtE"
+ },
+ {
+  "id": "A178",
+  "file": "app/common.py",
+  "line": 1019,
+  "operator": "ror",
+  "change": "Eq -> NotEq"
+ },
+ {
+  "id": "A179",
+  "file": "app/common.py",
+  "line": 1023,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A180",
+  "file": "app/common.py",
+  "line": 1028,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A181",
+  "file": "app/common.py",
+  "line": 1032,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A182",
+  "file": "app/common.py",
+  "line": 1004,
+  "operator": "ror",
+  "change": "NotEq -> Eq"
+ },
+ {
+  "id": "A183",
+  "file": "app/common.py",
+  "line": 1004,
+  "operator": "ror",
+  "change": "NotEq -> Eq"
+ },
+ {
+  "id": "A184",
+  "file": "app/common.py",
+  "line": 1009,
+  "operator": "ror",
+  "change": "NotEq -> Eq"
+ },
+ {
+  "id": "A185",
+  "file": "app/common.py",
+  "line": 1009,
+  "operator": "ror",
+  "change": "NotEq -> Eq"
+ },
+ {
+  "id": "A186",
+  "file": "app/common.py",
+  "line": 1023,
+  "operator": "lcr",
+  "change": "Or -> And"
+ },
+ {
+  "id": "A187",
+  "file": "app/common.py",
+  "line": 1028,
+  "operator": "lcr",
+  "change": "Or -> And"
+ },
+ {
+  "id": "A188",
+  "file": "app/common.py",
+  "line": 1032,
+  "operator": "ror",
+  "change": "Gt -> GtE"
+ },
+ {
+  "id": "A189",
+  "file": "app/common.py",
+  "line": 1004,
+  "operator": "const+",
+  "change": "1 -> 2"
+ },
+ {
+  "id": "A190",
+  "file": "app/common.py",
+  "line": 1004,
+  "operator": "const-",
+  "change": "1 -> 0"
+ },
+ {
+  "id": "A191",
+  "file": "app/common.py",
+  "line": 1007,
+  "operator": "const+",
+  "change": "1 -> 2"
+ },
+ {
+  "id": "A192",
+  "file": "app/common.py",
+  "line": 1007,
+  "operator": "const-",
+  "change": "1 -> 0"
+ },
+ {
+  "id": "A193",
+  "file": "app/common.py",
+  "line": 1009,
+  "operator": "const+",
+  "change": "1 -> 2"
+ },
+ {
+  "id": "A194",
+  "file": "app/common.py",
+  "line": 1009,
+  "operator": "const-",
+  "change": "1 -> 0"
+ },
+ {
+  "id": "A195",
+  "file": "app/common.py",
+  "line": 1012,
+  "operator": "const+",
+  "change": "1 -> 2"
+ },
+ {
+  "id": "A196",
+  "file": "app/common.py",
+  "line": 1012,
+  "operator": "const-",
+  "change": "1 -> 0"
+ },
+ {
+  "id": "A197",
+  "file": "app/common.py",
+  "line": 1023,
+  "operator": "ror",
+  "change": "NotEq -> Eq"
+ },
+ {
+  "id": "A198",
+  "file": "app/common.py",
+  "line": 1023,
+  "operator": "ror",
+  "change": "NotEq -> Eq"
+ },
+ {
+  "id": "A199",
+  "file": "app/common.py",
+  "line": 1028,
+  "operator": "ror",
+  "change": "NotEq -> Eq"
+ },
+ {
+  "id": "A200",
+  "file": "app/common.py",
+  "line": 1028,
+  "operator": "ror",
+  "change": "NotEq -> Eq"
+ },
+ {
+  "id": "A201",
+  "file": "app/common.py",
+  "line": 1004,
+  "operator": "const+",
+  "change": "0 -> 1"
+ },
+ {
+  "id": "A202",
+  "file": "app/common.py",
+  "line": 1004,
+  "operator": "const-",
+  "change": "0 -> -1"
+ },
+ {
+  "id": "A203",
+  "file": "app/common.py",
+  "line": 1007,
+  "operator": "const+",
+  "change": "0 -> 1"
+ },
+ {
+  "id": "A204",
+  "file": "app/common.py",
+  "line": 1007,
+  "operator": "const-",
+  "change": "0 -> -1"
+ },
+ {
+  "id": "A205",
+  "file": "app/common.py",
+  "line": 1009,
+  "operator": "const+",
+  "change": "0 -> 1"
+ },
+ {
+  "id": "A206",
+  "file": "app/common.py",
+  "line": 1009,
+  "operator": "const-",
+  "change": "0 -> -1"
+ },
+ {
+  "id": "A207",
+  "file": "app/common.py",
+  "line": 1012,
+  "operator": "const+",
+  "change": "0 -> 1"
+ },
+ {
+  "id": "A208",
+  "file": "app/common.py",
+  "line": 1012,
+  "operator": "const-",
+  "change": "0 -> -1"
+ },
+ {
+  "id": "A209",
+  "file": "app/common.py",
+  "line": 1023,
+  "operator": "const+",
+  "change": "1 -> 2"
+ },
+ {
+  "id": "A210",
+  "file": "app/common.py",
+  "line": 1023,
+  "operator": "const-",
+  "change": "1 -> 0"
+ },
+ {
+  "id": "A211",
+  "file": "app/common.py",
+  "line": 1026,
+  "operator": "const+",
+  "change": "1 -> 2"
+ },
+ {
+  "id": "A212",
+  "file": "app/common.py",
+  "line": 1026,
+  "operator": "const-",
+  "change": "1 -> 0"
+ },
+ {
+  "id": "A213",
+  "file": "app/common.py",
+  "line": 1028,
+  "operator": "const+",
+  "change": "1 -> 2"
+ },
+ {
+  "id": "A214",
+  "file": "app/common.py",
+  "line": 1028,
+  "operator": "const-",
+  "change": "1 -> 0"
+ },
+ {
+  "id": "A215",
+  "file": "app/common.py",
+  "line": 1031,
+  "operator": "const+",
+  "change": "1 -> 2"
+ },
+ {
+  "id": "A216",
+  "file": "app/common.py",
+  "line": 1031,
+  "operator": "const-",
+  "change": "1 -> 0"
+ },
+ {
+  "id": "A217",
+  "file": "app/common.py",
+  "line": 1004,
+  "operator": "const+",
+  "change": "0 -> 1"
+ },
+ {
+  "id": "A218",
+  "file": "app/common.py",
+  "line": 1004,
+  "operator": "const-",
+  "change": "0 -> -1"
+ },
+ {
+  "id": "A219",
+  "file": "app/common.py",
+  "line": 1009,
+  "operator": "const+",
+  "change": "0 -> 1"
+ },
+ {
+  "id": "A220",
+  "file": "app/common.py",
+  "line": 1009,
+  "operator": "const-",
+  "change": "0 -> -1"
+ },
+ {
+  "id": "A221",
+  "file": "app/common.py",
+  "line": 1023,
+  "operator": "const+",
+  "change": "0 -> 1"
+ },
+ {
+  "id": "A222",
+  "file": "app/common.py",
+  "line": 1023,
+  "operator": "const-",
+  "change": "0 -> -1"
+ },
+ {
+  "id": "A223",
+  "file": "app/common.py",
+  "line": 1026,
+  "operator": "const+",
+  "change": "0 -> 1"
+ },
+ {
+  "id": "A224",
+  "file": "app/common.py",
+  "line": 1026,
+  "operator": "const-",
+  "change": "0 -> -1"
+ },
+ {
+  "id": "A225",
+  "file": "app/common.py",
+  "line": 1028,
+  "operator": "const+",
+  "change": "0 -> 1"
+ },
+ {
+  "id": "A226",
+  "file": "app/common.py",
+  "line": 1028,
+  "operator": "const-",
+  "change": "0 -> -1"
+ },
+ {
+  "id": "A227",
+  "file": "app/common.py",
+  "line": 1031,
+  "operator": "const+",
+  "change": "0 -> 1"
+ },
+ {
+  "id": "A228",
+  "file": "app/common.py",
+  "line": 1031,
+  "operator": "const-",
+  "change": "0 -> -1"
+ },
+ {
+  "id": "A229",
+  "file": "app/common.py",
+  "line": 1023,
+  "operator": "const+",
+  "change": "0 -> 1"
+ },
+ {
+  "id": "A230",
+  "file": "app/common.py",
+  "line": 1023,
+  "operator": "const-",
+  "change": "0 -> -1"
+ },
+ {
+  "id": "A231",
+  "file": "app/common.py",
+  "line": 1028,
+  "operator": "const+",
+  "change": "0 -> 1"
+ },
+ {
+  "id": "A232",
+  "file": "app/common.py",
+  "line": 1028,
+  "operator": "const-",
+  "change": "0 -> -1"
+ },
+ {
+  "id": "A233",
+  "file": "app/common.py",
+  "line": 1043,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A234",
+  "file": "app/common.py",
+  "line": 1044,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A235",
+  "file": "app/common.py",
+  "line": 1044,
+  "operator": "ror",
+  "change": "Eq -> NotEq"
+ },
+ {
+  "id": "A236",
+  "file": "app/common.py",
+  "line": 1041,
+  "operator": "mongo",
+  "change": "$or -> $and"
+ },
+ {
+  "id": "A237",
+  "file": "app/common.py",
+  "line": 1041,
+  "operator": "mongo",
+  "change": "$eq -> $ne"
+ },
+ {
+  "id": "A238",
+  "file": "app/common.py",
+  "line": 1041,
+  "operator": "mongo",
+  "change": "$eq -> $ne"
+ },
+ {
+  "id": "A239",
+  "file": "app/common.py",
+  "line": 1055,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A240",
+  "file": "app/common.py",
+  "line": 1056,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A241",
+  "file": "app/common.py",
+  "line": 1058,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A242",
+  "file": "app/common.py",
+  "line": 1056,
+  "operator": "ror",
+  "change": "Eq -> NotEq"
+ },
+ {
+  "id": "A243",
+  "file": "app/common.py",
+  "line": 1058,
+  "operator": "ror",
+  "change": "Eq -> NotEq"
+ },
+ {
+  "id": "A244",
+  "file": "app/common.py",
+  "line": 1053,
+  "operator": "mongo",
+  "change": "$eq -> $ne"
+ },
+ {
+  "id": "A245",
+  "file": "app/common.py",
+  "line": 1065,
+  "operator": "neg",
+  "change": "condition negated"
+ },
+ {
+  "id": "A246",
+  "file": "app/common.py",
+  "line": 1065,
+  "operator": "ror",
+  "change": "Eq -> NotEq"
+ }
+]

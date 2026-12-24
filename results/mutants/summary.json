@@ -1,0 +1,3405 @@
+{
+ "mutants_generated": 246,
+ "mutants_run": 246,
+ "not_run": [],
+ "control_A000": {
+  "relations": [],
+  "stored_panel": 0,
+  "oracle": 0,
+  "stored_relation_requests": 0
+ },
+ "killed_any": 181,
+ "killed_relations": 90,
+ "killed_stored_relation_requests": 179,
+ "killed_stored_panel": 179,
+ "killed_oracle": 173,
+ "relations_only": [],
+ "survived_all": 65,
+ "by_operator": {
+  "aor": {
+   "n": 2,
+   "killed_any": 2,
+   "killed_relations": 0
+  },
+  "const+": {
+   "n": 38,
+   "killed_any": 32,
+   "killed_relations": 10
+  },
+  "const-": {
+   "n": 38,
+   "killed_any": 22,
+   "killed_relations": 11
+  },
+  "lcr": {
+   "n": 6,
+   "killed_any": 1,
+   "killed_relations": 1
+  },
+  "mongo": {
+   "n": 79,
+   "killed_any": 57,
+   "killed_relations": 25
+  },
+  "neg": {
+   "n": 55,
+   "killed_any": 47,
+   "killed_relations": 27
+  },
+  "ror": {
+   "n": 28,
+   "killed_any": 20,
+   "killed_relations": 16
+  }
+ },
+ "relation_counts": {
+  "MR04-multi-range": 5,
+  "MR05-presence-flag": 4,
+  "MR14-repeat": 2,
+  "MR06a-test-id-union": 2,
+  "MR35-returned-variant-overlaps": 58,
+  "MR10-point-range": 8,
+  "MR12-wrong-build-number": 43,
+  "MR18-subsuming-in-intersecting": 57,
+  "MR23-structural-build": 58,
+  "MR03-build-equivalence": 54,
+  "MR19-intersecting-monotone": 47,
+  "MR20-subsuming-antitone": 47,
+  "MR21-intersecting-partition": 47,
+  "MR22-simple-and-structural-disjoint": 44,
+  "MR11-point-other-build": 49,
+  "MR02-subrange": 4,
+  "MR34-span": 4
+ },
+ "rows": [
+  {
+   "id": "A001",
+   "file": "app/endpoints.py",
+   "line": 22,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 161,
+   "stored_relation_requests": 2020,
+   "oracle": 161
+  },
+  {
+   "id": "A002",
+   "file": "app/endpoints.py",
+   "line": 33,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 174,
+   "stored_relation_requests": 2034,
+   "oracle": 174
+  },
+  {
+   "id": "A003",
+   "file": "app/endpoints.py",
+   "line": 38,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 182,
+   "stored_relation_requests": 2060,
+   "oracle": 182
+  },
+  {
+   "id": "A004",
+   "file": "app/endpoints.py",
+   "line": 43,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 168,
+   "stored_relation_requests": 2022,
+   "oracle": 168
+  },
+  {
+   "id": "A005",
+   "file": "app/endpoints.py",
+   "line": 170,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR04-multi-range",
+    "MR05-presence-flag",
+    "MR14-repeat"
+   ],
+   "stored_panel": 182,
+   "stored_relation_requests": 2060,
+   "oracle": 100
+  },
+  {
+   "id": "A006",
+   "file": "app/endpoints.py",
+   "line": 92,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 134,
+   "stored_relation_requests": 1776,
+   "oracle": 134
+  },
+  {
+   "id": "A007",
+   "file": "app/endpoints.py",
+   "line": 128,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR05-presence-flag"
+   ],
+   "stored_panel": 100,
+   "stored_relation_requests": 1518,
+   "oracle": 100
+  },
+  {
+   "id": "A008",
+   "file": "app/endpoints.py",
+   "line": 30,
+   "operator": "mongo",
+   "change": "$eq -> $ne",
+   "relations": [
+    "MR06a-test-id-union"
+   ],
+   "stored_panel": 117,
+   "stored_relation_requests": 1647,
+   "oracle": 117
+  },
+  {
+   "id": "A009",
+   "file": "app/endpoints.py",
+   "line": 92,
+   "operator": "ror",
+   "change": "IsNot -> Is",
+   "relations": [],
+   "stored_panel": 134,
+   "stored_relation_requests": 1776,
+   "oracle": 134
+  },
+  {
+   "id": "A010",
+   "file": "app/endpoints.py",
+   "line": 129,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR05-presence-flag"
+   ],
+   "stored_panel": 100,
+   "stored_relation_requests": 1518,
+   "oracle": 100
+  },
+  {
+   "id": "A011",
+   "file": "app/endpoints.py",
+   "line": 35,
+   "operator": "mongo",
+   "change": "$in -> $nin",
+   "relations": [
+    "MR06a-test-id-union"
+   ],
+   "stored_panel": 7,
+   "stored_relation_requests": 110,
+   "oracle": 7
+  },
+  {
+   "id": "A012",
+   "file": "app/endpoints.py",
+   "line": 40,
+   "operator": "mongo",
+   "change": "$in -> $nin",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A013",
+   "file": "app/endpoints.py",
+   "line": 45,
+   "operator": "mongo",
+   "change": "$eq -> $ne",
+   "relations": [],
+   "stored_panel": 12,
+   "stored_relation_requests": 120,
+   "oracle": 12
+  },
+  {
+   "id": "A014",
+   "file": "app/endpoints.py",
+   "line": 73,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [],
+   "stored_panel": 182,
+   "stored_relation_requests": 2060,
+   "oracle": 182
+  },
+  {
+   "id": "A015",
+   "file": "app/endpoints.py",
+   "line": 110,
+   "operator": "mongo",
+   "change": "$in -> $nin",
+   "relations": [],
+   "stored_panel": 100,
+   "stored_relation_requests": 1518,
+   "oracle": 100
+  },
+  {
+   "id": "A016",
+   "file": "app/endpoints.py",
+   "line": 138,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A017",
+   "file": "app/endpoints.py",
+   "line": 147,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A018",
+   "file": "app/endpoints.py",
+   "line": 76,
+   "operator": "mongo",
+   "change": "$or -> $and",
+   "relations": [],
+   "stored_panel": 140,
+   "stored_relation_requests": 1728,
+   "oracle": 140
+  },
+  {
+   "id": "A019",
+   "file": "app/endpoints.py",
+   "line": 159,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A020",
+   "file": "app/endpoints.py",
+   "line": 74,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [],
+   "stored_panel": 182,
+   "stored_relation_requests": 2060,
+   "oracle": 182
+  },
+  {
+   "id": "A021",
+   "file": "app/endpoints.py",
+   "line": 75,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [],
+   "stored_panel": 182,
+   "stored_relation_requests": 2060,
+   "oracle": 182
+  },
+  {
+   "id": "A022",
+   "file": "app/endpoints.py",
+   "line": 75,
+   "operator": "mongo",
+   "change": "$gte -> $gt",
+   "relations": [],
+   "stored_panel": 89,
+   "stored_relation_requests": 1401,
+   "oracle": 89
+  },
+  {
+   "id": "A023",
+   "file": "app/endpoints.py",
+   "line": 76,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [],
+   "stored_panel": 182,
+   "stored_relation_requests": 2060,
+   "oracle": 182
+  },
+  {
+   "id": "A024",
+   "file": "app/endpoints.py",
+   "line": 90,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [],
+   "stored_panel": 182,
+   "stored_relation_requests": 2060,
+   "oracle": 182
+  },
+  {
+   "id": "A025",
+   "file": "app/endpoints.py",
+   "line": 90,
+   "operator": "mongo",
+   "change": "$eq -> $ne",
+   "relations": [
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 100,
+   "stored_relation_requests": 1521,
+   "oracle": 100
+  },
+  {
+   "id": "A026",
+   "file": "app/endpoints.py",
+   "line": 154,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A027",
+   "file": "app/endpoints.py",
+   "line": 75,
+   "operator": "const+",
+   "change": "1 -> 2",
+   "relations": [],
+   "stored_panel": 89,
+   "stored_relation_requests": 1401,
+   "oracle": 89
+  },
+  {
+   "id": "A028",
+   "file": "app/endpoints.py",
+   "line": 75,
+   "operator": "const-",
+   "change": "1 -> 0",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A029",
+   "file": "app/endpoints.py",
+   "line": 78,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [
+    "MR10-point-range",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 115,
+   "stored_relation_requests": 1264,
+   "oracle": 115
+  },
+  {
+   "id": "A030",
+   "file": "app/endpoints.py",
+   "line": 84,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [
+    "MR10-point-range",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 115,
+   "stored_relation_requests": 1264,
+   "oracle": 115
+  },
+  {
+   "id": "A031",
+   "file": "app/endpoints.py",
+   "line": 93,
+   "operator": "mongo",
+   "change": "$or -> $and",
+   "relations": [],
+   "stored_panel": 114,
+   "stored_relation_requests": 981,
+   "oracle": 114
+  },
+  {
+   "id": "A032",
+   "file": "app/endpoints.py",
+   "line": 95,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [
+    "MR12-wrong-build-number",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 112,
+   "stored_relation_requests": 755,
+   "oracle": 112
+  },
+  {
+   "id": "A033",
+   "file": "app/endpoints.py",
+   "line": 101,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [
+    "MR12-wrong-build-number",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 112,
+   "stored_relation_requests": 755,
+   "oracle": 112
+  },
+  {
+   "id": "A034",
+   "file": "app/endpoints.py",
+   "line": 154,
+   "operator": "lcr",
+   "change": "And -> Or",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A035",
+   "file": "app/endpoints.py",
+   "line": 93,
+   "operator": "const+",
+   "change": "2 -> 3",
+   "relations": [],
+   "stored_panel": 114,
+   "stored_relation_requests": 981,
+   "oracle": 114
+  },
+  {
+   "id": "A036",
+   "file": "app/endpoints.py",
+   "line": 93,
+   "operator": "const-",
+   "change": "2 -> 1",
+   "relations": [],
+   "stored_panel": 114,
+   "stored_relation_requests": 981,
+   "oracle": 114
+  },
+  {
+   "id": "A037",
+   "file": "app/endpoints.py",
+   "line": 154,
+   "operator": "ror",
+   "change": "In -> NotIn",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A038",
+   "file": "app/endpoints.py",
+   "line": 154,
+   "operator": "ror",
+   "change": "In -> NotIn",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A039",
+   "file": "app/endpoints.py",
+   "line": 93,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [],
+   "stored_panel": 114,
+   "stored_relation_requests": 981,
+   "oracle": 114
+  },
+  {
+   "id": "A040",
+   "file": "app/endpoints.py",
+   "line": 79,
+   "operator": "mongo",
+   "change": "$lte -> $lt",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A041",
+   "file": "app/endpoints.py",
+   "line": 80,
+   "operator": "mongo",
+   "change": "$gt -> $gte",
+   "relations": [
+    "MR10-point-range"
+   ],
+   "stored_panel": 5,
+   "stored_relation_requests": 163,
+   "oracle": 5
+  },
+  {
+   "id": "A042",
+   "file": "app/endpoints.py",
+   "line": 85,
+   "operator": "mongo",
+   "change": "$gte -> $gt",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A043",
+   "file": "app/endpoints.py",
+   "line": 86,
+   "operator": "mongo",
+   "change": "$lt -> $lte",
+   "relations": [
+    "MR10-point-range"
+   ],
+   "stored_panel": 4,
+   "stored_relation_requests": 179,
+   "oracle": 4
+  },
+  {
+   "id": "A044",
+   "file": "app/endpoints.py",
+   "line": 96,
+   "operator": "mongo",
+   "change": "$lte -> $lt",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A045",
+   "file": "app/endpoints.py",
+   "line": 97,
+   "operator": "mongo",
+   "change": "$gt -> $gte",
+   "relations": [],
+   "stored_panel": 4,
+   "stored_relation_requests": 1,
+   "oracle": 4
+  },
+  {
+   "id": "A046",
+   "file": "app/endpoints.py",
+   "line": 102,
+   "operator": "mongo",
+   "change": "$gte -> $gt",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A047",
+   "file": "app/endpoints.py",
+   "line": 103,
+   "operator": "mongo",
+   "change": "$lt -> $lte",
+   "relations": [],
+   "stored_panel": 4,
+   "stored_relation_requests": 0,
+   "oracle": 4
+  },
+  {
+   "id": "A048",
+   "file": "app/endpoints.py",
+   "line": 303,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 68,
+   "stored_relation_requests": 570,
+   "oracle": 68
+  },
+  {
+   "id": "A049",
+   "file": "app/endpoints.py",
+   "line": 314,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 68,
+   "stored_relation_requests": 570,
+   "oracle": 68
+  },
+  {
+   "id": "A050",
+   "file": "app/endpoints.py",
+   "line": 319,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 68,
+   "stored_relation_requests": 570,
+   "oracle": 68
+  },
+  {
+   "id": "A051",
+   "file": "app/endpoints.py",
+   "line": 324,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 68,
+   "stored_relation_requests": 570,
+   "oracle": 68
+  },
+  {
+   "id": "A052",
+   "file": "app/endpoints.py",
+   "line": 430,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR18-subsuming-in-intersecting"
+   ],
+   "stored_panel": 68,
+   "stored_relation_requests": 570,
+   "oracle": 47
+  },
+  {
+   "id": "A053",
+   "file": "app/endpoints.py",
+   "line": 373,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR18-subsuming-in-intersecting"
+   ],
+   "stored_panel": 54,
+   "stored_relation_requests": 456,
+   "oracle": 54
+  },
+  {
+   "id": "A054",
+   "file": "app/endpoints.py",
+   "line": 409,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR18-subsuming-in-intersecting"
+   ],
+   "stored_panel": 47,
+   "stored_relation_requests": 399,
+   "oracle": 47
+  },
+  {
+   "id": "A055",
+   "file": "app/endpoints.py",
+   "line": 311,
+   "operator": "mongo",
+   "change": "$eq -> $ne",
+   "relations": [
+    "MR18-subsuming-in-intersecting"
+   ],
+   "stored_panel": 68,
+   "stored_relation_requests": 570,
+   "oracle": 68
+  },
+  {
+   "id": "A056",
+   "file": "app/endpoints.py",
+   "line": 373,
+   "operator": "ror",
+   "change": "IsNot -> Is",
+   "relations": [
+    "MR18-subsuming-in-intersecting"
+   ],
+   "stored_panel": 54,
+   "stored_relation_requests": 456,
+   "oracle": 54
+  },
+  {
+   "id": "A057",
+   "file": "app/endpoints.py",
+   "line": 410,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR18-subsuming-in-intersecting"
+   ],
+   "stored_panel": 47,
+   "stored_relation_requests": 399,
+   "oracle": 47
+  },
+  {
+   "id": "A058",
+   "file": "app/endpoints.py",
+   "line": 316,
+   "operator": "mongo",
+   "change": "$in -> $nin",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A059",
+   "file": "app/endpoints.py",
+   "line": 321,
+   "operator": "mongo",
+   "change": "$in -> $nin",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A060",
+   "file": "app/endpoints.py",
+   "line": 326,
+   "operator": "mongo",
+   "change": "$eq -> $ne",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A061",
+   "file": "app/endpoints.py",
+   "line": 354,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [],
+   "stored_panel": 68,
+   "stored_relation_requests": 570,
+   "oracle": 68
+  },
+  {
+   "id": "A062",
+   "file": "app/endpoints.py",
+   "line": 391,
+   "operator": "mongo",
+   "change": "$in -> $nin",
+   "relations": [
+    "MR18-subsuming-in-intersecting"
+   ],
+   "stored_panel": 47,
+   "stored_relation_requests": 399,
+   "oracle": 47
+  },
+  {
+   "id": "A063",
+   "file": "app/endpoints.py",
+   "line": 419,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A064",
+   "file": "app/endpoints.py",
+   "line": 357,
+   "operator": "mongo",
+   "change": "$or -> $and",
+   "relations": [
+    "MR18-subsuming-in-intersecting"
+   ],
+   "stored_panel": 55,
+   "stored_relation_requests": 513,
+   "oracle": 55
+  },
+  {
+   "id": "A065",
+   "file": "app/endpoints.py",
+   "line": 355,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [],
+   "stored_panel": 68,
+   "stored_relation_requests": 570,
+   "oracle": 68
+  },
+  {
+   "id": "A066",
+   "file": "app/endpoints.py",
+   "line": 355,
+   "operator": "mongo",
+   "change": "$ne -> $eq",
+   "relations": [
+    "MR18-subsuming-in-intersecting"
+   ],
+   "stored_panel": 47,
+   "stored_relation_requests": 399,
+   "oracle": 47
+  },
+  {
+   "id": "A067",
+   "file": "app/endpoints.py",
+   "line": 356,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [],
+   "stored_panel": 68,
+   "stored_relation_requests": 570,
+   "oracle": 68
+  },
+  {
+   "id": "A068",
+   "file": "app/endpoints.py",
+   "line": 356,
+   "operator": "mongo",
+   "change": "$ne -> $eq",
+   "relations": [
+    "MR18-subsuming-in-intersecting"
+   ],
+   "stored_panel": 47,
+   "stored_relation_requests": 399,
+   "oracle": 47
+  },
+  {
+   "id": "A069",
+   "file": "app/endpoints.py",
+   "line": 357,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [],
+   "stored_panel": 68,
+   "stored_relation_requests": 570,
+   "oracle": 68
+  },
+  {
+   "id": "A070",
+   "file": "app/endpoints.py",
+   "line": 371,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [],
+   "stored_panel": 68,
+   "stored_relation_requests": 570,
+   "oracle": 68
+  },
+  {
+   "id": "A071",
+   "file": "app/endpoints.py",
+   "line": 371,
+   "operator": "mongo",
+   "change": "$eq -> $ne",
+   "relations": [
+    "MR18-subsuming-in-intersecting"
+   ],
+   "stored_panel": 47,
+   "stored_relation_requests": 406,
+   "oracle": 47
+  },
+  {
+   "id": "A072",
+   "file": "app/endpoints.py",
+   "line": 359,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [
+    "MR23-structural-build"
+   ],
+   "stored_panel": 19,
+   "stored_relation_requests": 110,
+   "oracle": 19
+  },
+  {
+   "id": "A073",
+   "file": "app/endpoints.py",
+   "line": 365,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [
+    "MR23-structural-build"
+   ],
+   "stored_panel": 19,
+   "stored_relation_requests": 110,
+   "oracle": 19
+  },
+  {
+   "id": "A074",
+   "file": "app/endpoints.py",
+   "line": 374,
+   "operator": "mongo",
+   "change": "$or -> $and",
+   "relations": [],
+   "stored_panel": 49,
+   "stored_relation_requests": 363,
+   "oracle": 49
+  },
+  {
+   "id": "A075",
+   "file": "app/endpoints.py",
+   "line": 376,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [
+    "MR23-structural-build"
+   ],
+   "stored_panel": 24,
+   "stored_relation_requests": 87,
+   "oracle": 24
+  },
+  {
+   "id": "A076",
+   "file": "app/endpoints.py",
+   "line": 382,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [
+    "MR23-structural-build"
+   ],
+   "stored_panel": 24,
+   "stored_relation_requests": 87,
+   "oracle": 24
+  },
+  {
+   "id": "A077",
+   "file": "app/endpoints.py",
+   "line": 374,
+   "operator": "const+",
+   "change": "2 -> 3",
+   "relations": [],
+   "stored_panel": 49,
+   "stored_relation_requests": 363,
+   "oracle": 49
+  },
+  {
+   "id": "A078",
+   "file": "app/endpoints.py",
+   "line": 374,
+   "operator": "const-",
+   "change": "2 -> 1",
+   "relations": [],
+   "stored_panel": 49,
+   "stored_relation_requests": 363,
+   "oracle": 49
+  },
+  {
+   "id": "A079",
+   "file": "app/endpoints.py",
+   "line": 374,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [],
+   "stored_panel": 49,
+   "stored_relation_requests": 363,
+   "oracle": 49
+  },
+  {
+   "id": "A080",
+   "file": "app/endpoints.py",
+   "line": 360,
+   "operator": "mongo",
+   "change": "$lte -> $lt",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A081",
+   "file": "app/endpoints.py",
+   "line": 361,
+   "operator": "mongo",
+   "change": "$gt -> $gte",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A082",
+   "file": "app/endpoints.py",
+   "line": 366,
+   "operator": "mongo",
+   "change": "$gte -> $gt",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A083",
+   "file": "app/endpoints.py",
+   "line": 367,
+   "operator": "mongo",
+   "change": "$lt -> $lte",
+   "relations": [],
+   "stored_panel": 1,
+   "stored_relation_requests": 0,
+   "oracle": 1
+  },
+  {
+   "id": "A084",
+   "file": "app/endpoints.py",
+   "line": 377,
+   "operator": "mongo",
+   "change": "$lte -> $lt",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A085",
+   "file": "app/endpoints.py",
+   "line": 378,
+   "operator": "mongo",
+   "change": "$gt -> $gte",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A086",
+   "file": "app/endpoints.py",
+   "line": 383,
+   "operator": "mongo",
+   "change": "$gte -> $gt",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A087",
+   "file": "app/endpoints.py",
+   "line": 384,
+   "operator": "mongo",
+   "change": "$lt -> $lte",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A088",
+   "file": "app/endpoints.py",
+   "line": 451,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 50,
+   "stored_relation_requests": 342,
+   "oracle": 50
+  },
+  {
+   "id": "A089",
+   "file": "app/endpoints.py",
+   "line": 462,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 50,
+   "stored_relation_requests": 342,
+   "oracle": 50
+  },
+  {
+   "id": "A090",
+   "file": "app/endpoints.py",
+   "line": 467,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 50,
+   "stored_relation_requests": 342,
+   "oracle": 50
+  },
+  {
+   "id": "A091",
+   "file": "app/endpoints.py",
+   "line": 472,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 50,
+   "stored_relation_requests": 342,
+   "oracle": 50
+  },
+  {
+   "id": "A092",
+   "file": "app/endpoints.py",
+   "line": 561,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 50,
+   "stored_relation_requests": 342,
+   "oracle": 26
+  },
+  {
+   "id": "A093",
+   "file": "app/endpoints.py",
+   "line": 512,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 35,
+   "stored_relation_requests": 215,
+   "oracle": 35
+  },
+  {
+   "id": "A094",
+   "file": "app/endpoints.py",
+   "line": 540,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 26,
+   "stored_relation_requests": 162,
+   "oracle": 26
+  },
+  {
+   "id": "A095",
+   "file": "app/endpoints.py",
+   "line": 459,
+   "operator": "mongo",
+   "change": "$eq -> $ne",
+   "relations": [
+    "MR18-subsuming-in-intersecting"
+   ],
+   "stored_panel": 43,
+   "stored_relation_requests": 184,
+   "oracle": 43
+  },
+  {
+   "id": "A096",
+   "file": "app/endpoints.py",
+   "line": 512,
+   "operator": "ror",
+   "change": "IsNot -> Is",
+   "relations": [],
+   "stored_panel": 35,
+   "stored_relation_requests": 215,
+   "oracle": 35
+  },
+  {
+   "id": "A097",
+   "file": "app/endpoints.py",
+   "line": 541,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 26,
+   "stored_relation_requests": 162,
+   "oracle": 26
+  },
+  {
+   "id": "A098",
+   "file": "app/endpoints.py",
+   "line": 464,
+   "operator": "mongo",
+   "change": "$in -> $nin",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A099",
+   "file": "app/endpoints.py",
+   "line": 469,
+   "operator": "mongo",
+   "change": "$in -> $nin",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A100",
+   "file": "app/endpoints.py",
+   "line": 474,
+   "operator": "mongo",
+   "change": "$eq -> $ne",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A101",
+   "file": "app/endpoints.py",
+   "line": 502,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [],
+   "stored_panel": 50,
+   "stored_relation_requests": 342,
+   "oracle": 50
+  },
+  {
+   "id": "A102",
+   "file": "app/endpoints.py",
+   "line": 522,
+   "operator": "mongo",
+   "change": "$in -> $nin",
+   "relations": [],
+   "stored_panel": 26,
+   "stored_relation_requests": 162,
+   "oracle": 26
+  },
+  {
+   "id": "A103",
+   "file": "app/endpoints.py",
+   "line": 550,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A104",
+   "file": "app/endpoints.py",
+   "line": 505,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [
+    "MR18-subsuming-in-intersecting"
+   ],
+   "stored_panel": 40,
+   "stored_relation_requests": 262,
+   "oracle": 40
+  },
+  {
+   "id": "A105",
+   "file": "app/endpoints.py",
+   "line": 503,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [],
+   "stored_panel": 50,
+   "stored_relation_requests": 342,
+   "oracle": 50
+  },
+  {
+   "id": "A106",
+   "file": "app/endpoints.py",
+   "line": 503,
+   "operator": "mongo",
+   "change": "$ne -> $eq",
+   "relations": [],
+   "stored_panel": 26,
+   "stored_relation_requests": 162,
+   "oracle": 26
+  },
+  {
+   "id": "A107",
+   "file": "app/endpoints.py",
+   "line": 504,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [],
+   "stored_panel": 50,
+   "stored_relation_requests": 342,
+   "oracle": 50
+  },
+  {
+   "id": "A108",
+   "file": "app/endpoints.py",
+   "line": 504,
+   "operator": "mongo",
+   "change": "$ne -> $eq",
+   "relations": [],
+   "stored_panel": 26,
+   "stored_relation_requests": 162,
+   "oracle": 26
+  },
+  {
+   "id": "A109",
+   "file": "app/endpoints.py",
+   "line": 505,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [],
+   "stored_panel": 50,
+   "stored_relation_requests": 342,
+   "oracle": 50
+  },
+  {
+   "id": "A110",
+   "file": "app/endpoints.py",
+   "line": 510,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [],
+   "stored_panel": 50,
+   "stored_relation_requests": 342,
+   "oracle": 50
+  },
+  {
+   "id": "A111",
+   "file": "app/endpoints.py",
+   "line": 510,
+   "operator": "mongo",
+   "change": "$eq -> $ne",
+   "relations": [],
+   "stored_panel": 26,
+   "stored_relation_requests": 162,
+   "oracle": 26
+  },
+  {
+   "id": "A112",
+   "file": "app/endpoints.py",
+   "line": 513,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [],
+   "stored_panel": 34,
+   "stored_relation_requests": 229,
+   "oracle": 34
+  },
+  {
+   "id": "A113",
+   "file": "app/endpoints.py",
+   "line": 506,
+   "operator": "mongo",
+   "change": "$lte -> $lt",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A114",
+   "file": "app/endpoints.py",
+   "line": 507,
+   "operator": "mongo",
+   "change": "$gte -> $gt",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A115",
+   "file": "app/endpoints.py",
+   "line": 513,
+   "operator": "const+",
+   "change": "2 -> 3",
+   "relations": [],
+   "stored_panel": 34,
+   "stored_relation_requests": 229,
+   "oracle": 34
+  },
+  {
+   "id": "A116",
+   "file": "app/endpoints.py",
+   "line": 513,
+   "operator": "const-",
+   "change": "2 -> 1",
+   "relations": [],
+   "stored_panel": 34,
+   "stored_relation_requests": 229,
+   "oracle": 34
+  },
+  {
+   "id": "A117",
+   "file": "app/endpoints.py",
+   "line": 515,
+   "operator": "mongo",
+   "change": "$lte -> $lt",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A118",
+   "file": "app/endpoints.py",
+   "line": 516,
+   "operator": "mongo",
+   "change": "$gte -> $gt",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A119",
+   "file": "app/endpoints.py",
+   "line": 513,
+   "operator": "mongo",
+   "change": "$and -> $or",
+   "relations": [],
+   "stored_panel": 34,
+   "stored_relation_requests": 229,
+   "oracle": 34
+  },
+  {
+   "id": "A120",
+   "file": "app/common.py",
+   "line": 52,
+   "operator": "aor",
+   "change": "Add -> Sub",
+   "relations": [],
+   "stored_panel": 197,
+   "stored_relation_requests": 1573,
+   "oracle": 197
+  },
+  {
+   "id": "A121",
+   "file": "app/common.py",
+   "line": 54,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 197,
+   "stored_relation_requests": 1573,
+   "oracle": 197
+  },
+  {
+   "id": "A122",
+   "file": "app/common.py",
+   "line": 52,
+   "operator": "aor",
+   "change": "Add -> Sub",
+   "relations": [],
+   "stored_panel": 197,
+   "stored_relation_requests": 1573,
+   "oracle": 197
+  },
+  {
+   "id": "A123",
+   "file": "app/common.py",
+   "line": 54,
+   "operator": "ror",
+   "change": "NotIn -> In",
+   "relations": [],
+   "stored_panel": 197,
+   "stored_relation_requests": 1573,
+   "oracle": 197
+  },
+  {
+   "id": "A124",
+   "file": "app/common.py",
+   "line": 357,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 300,
+   "stored_relation_requests": 3032,
+   "oracle": 300
+  },
+  {
+   "id": "A125",
+   "file": "app/common.py",
+   "line": 362,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 300,
+   "stored_relation_requests": 2972,
+   "oracle": 300
+  },
+  {
+   "id": "A126",
+   "file": "app/common.py",
+   "line": 357,
+   "operator": "ror",
+   "change": "Is -> IsNot",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 300,
+   "stored_relation_requests": 3032,
+   "oracle": 300
+  },
+  {
+   "id": "A127",
+   "file": "app/common.py",
+   "line": 362,
+   "operator": "ror",
+   "change": "Gt -> GtE",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A128",
+   "file": "app/common.py",
+   "line": 354,
+   "operator": "const+",
+   "change": "0 -> 1",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 300,
+   "stored_relation_requests": 3032,
+   "oracle": 300
+  },
+  {
+   "id": "A129",
+   "file": "app/common.py",
+   "line": 354,
+   "operator": "const-",
+   "change": "0 -> -1",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 300,
+   "stored_relation_requests": 3032,
+   "oracle": 300
+  },
+  {
+   "id": "A130",
+   "file": "app/common.py",
+   "line": 358,
+   "operator": "const+",
+   "change": "400 -> 401",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 60,
+   "oracle": 0
+  },
+  {
+   "id": "A131",
+   "file": "app/common.py",
+   "line": 358,
+   "operator": "const-",
+   "change": "400 -> 399",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 60,
+   "oracle": 0
+  },
+  {
+   "id": "A132",
+   "file": "app/common.py",
+   "line": 362,
+   "operator": "const+",
+   "change": "0 -> 1",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A133",
+   "file": "app/common.py",
+   "line": 362,
+   "operator": "const-",
+   "change": "0 -> -1",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A134",
+   "file": "app/common.py",
+   "line": 362,
+   "operator": "const+",
+   "change": "1 -> 2",
+   "relations": [],
+   "stored_panel": 300,
+   "stored_relation_requests": 2972,
+   "oracle": 300
+  },
+  {
+   "id": "A135",
+   "file": "app/common.py",
+   "line": 362,
+   "operator": "const-",
+   "change": "1 -> 0",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A136",
+   "file": "app/common.py",
+   "line": 363,
+   "operator": "const+",
+   "change": "400 -> 401",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A137",
+   "file": "app/common.py",
+   "line": 363,
+   "operator": "const-",
+   "change": "400 -> 399",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A138",
+   "file": "app/common.py",
+   "line": 366,
+   "operator": "const+",
+   "change": "0 -> 1",
+   "relations": [
+    "MR04-multi-range",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition"
+   ],
+   "stored_panel": 300,
+   "stored_relation_requests": 2972,
+   "oracle": 173
+  },
+  {
+   "id": "A139",
+   "file": "app/common.py",
+   "line": 366,
+   "operator": "const-",
+   "change": "0 -> -1",
+   "relations": [
+    "MR04-multi-range",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition"
+   ],
+   "stored_panel": 300,
+   "stored_relation_requests": 2972,
+   "oracle": 173
+  },
+  {
+   "id": "A140",
+   "file": "app/common.py",
+   "line": 366,
+   "operator": "const+",
+   "change": "1 -> 2",
+   "relations": [],
+   "stored_panel": 300,
+   "stored_relation_requests": 2972,
+   "oracle": 300
+  },
+  {
+   "id": "A141",
+   "file": "app/common.py",
+   "line": 366,
+   "operator": "const-",
+   "change": "1 -> 0",
+   "relations": [
+    "MR04-multi-range",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition"
+   ],
+   "stored_panel": 300,
+   "stored_relation_requests": 2972,
+   "oracle": 173
+  },
+  {
+   "id": "A142",
+   "file": "app/common.py",
+   "line": 360,
+   "operator": "const+",
+   "change": "1 -> 2",
+   "relations": [],
+   "stored_panel": 300,
+   "stored_relation_requests": 2972,
+   "oracle": 300
+  },
+  {
+   "id": "A143",
+   "file": "app/common.py",
+   "line": 360,
+   "operator": "const-",
+   "change": "1 -> 0",
+   "relations": [],
+   "stored_panel": 300,
+   "stored_relation_requests": 2972,
+   "oracle": 300
+  },
+  {
+   "id": "A144",
+   "file": "app/common.py",
+   "line": 363,
+   "operator": "const+",
+   "change": "0 -> 1",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A145",
+   "file": "app/common.py",
+   "line": 363,
+   "operator": "const-",
+   "change": "0 -> -1",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A146",
+   "file": "app/common.py",
+   "line": 363,
+   "operator": "const+",
+   "change": "1 -> 2",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A147",
+   "file": "app/common.py",
+   "line": 363,
+   "operator": "const-",
+   "change": "1 -> 0",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A148",
+   "file": "app/common.py",
+   "line": 375,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A149",
+   "file": "app/common.py",
+   "line": 375,
+   "operator": "ror",
+   "change": "IsNot -> Is",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A150",
+   "file": "app/common.py",
+   "line": 458,
+   "operator": "const+",
+   "change": "2 -> 3",
+   "relations": [],
+   "stored_panel": 27,
+   "stored_relation_requests": 120,
+   "oracle": 27
+  },
+  {
+   "id": "A151",
+   "file": "app/common.py",
+   "line": 458,
+   "operator": "const-",
+   "change": "2 -> 1",
+   "relations": [],
+   "stored_panel": 27,
+   "stored_relation_requests": 120,
+   "oracle": 27
+  },
+  {
+   "id": "A152",
+   "file": "app/common.py",
+   "line": 461,
+   "operator": "const+",
+   "change": "2 -> 3",
+   "relations": [],
+   "stored_panel": 27,
+   "stored_relation_requests": 120,
+   "oracle": 27
+  },
+  {
+   "id": "A153",
+   "file": "app/common.py",
+   "line": 461,
+   "operator": "const-",
+   "change": "2 -> 1",
+   "relations": [],
+   "stored_panel": 27,
+   "stored_relation_requests": 120,
+   "oracle": 27
+  },
+  {
+   "id": "A154",
+   "file": "app/common.py",
+   "line": 469,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A155",
+   "file": "app/common.py",
+   "line": 469,
+   "operator": "ror",
+   "change": "NotIn -> In",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A156",
+   "file": "app/common.py",
+   "line": 470,
+   "operator": "const+",
+   "change": "400 -> 401",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A157",
+   "file": "app/common.py",
+   "line": 470,
+   "operator": "const-",
+   "change": "400 -> 399",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A158",
+   "file": "app/common.py",
+   "line": 487,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR23-structural-build"
+   ],
+   "stored_panel": 52,
+   "stored_relation_requests": 295,
+   "oracle": 52
+  },
+  {
+   "id": "A159",
+   "file": "app/common.py",
+   "line": 491,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR23-structural-build"
+   ],
+   "stored_panel": 40,
+   "stored_relation_requests": 517,
+   "oracle": 40
+  },
+  {
+   "id": "A160",
+   "file": "app/common.py",
+   "line": 518,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR04-multi-range",
+    "MR05-presence-flag",
+    "MR14-repeat"
+   ],
+   "stored_panel": 300,
+   "stored_relation_requests": 3002,
+   "oracle": 173
+  },
+  {
+   "id": "A161",
+   "file": "app/common.py",
+   "line": 532,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR23-structural-build"
+   ],
+   "stored_panel": 92,
+   "stored_relation_requests": 812,
+   "oracle": 92
+  },
+  {
+   "id": "A162",
+   "file": "app/common.py",
+   "line": 532,
+   "operator": "lcr",
+   "change": "Or -> And",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR23-structural-build"
+   ],
+   "stored_panel": 92,
+   "stored_relation_requests": 812,
+   "oracle": 92
+  },
+  {
+   "id": "A163",
+   "file": "app/common.py",
+   "line": 535,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 197,
+   "stored_relation_requests": 1573,
+   "oracle": 197
+  },
+  {
+   "id": "A164",
+   "file": "app/common.py",
+   "line": 532,
+   "operator": "ror",
+   "change": "Is -> IsNot",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A165",
+   "file": "app/common.py",
+   "line": 535,
+   "operator": "ror",
+   "change": "Is -> IsNot",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 197,
+   "stored_relation_requests": 1573,
+   "oracle": 197
+  },
+  {
+   "id": "A166",
+   "file": "app/common.py",
+   "line": 536,
+   "operator": "const+",
+   "change": "422 -> 423",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A167",
+   "file": "app/common.py",
+   "line": 536,
+   "operator": "const-",
+   "change": "422 -> 421",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A168",
+   "file": "app/common.py",
+   "line": 993,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 197,
+   "stored_relation_requests": 1573,
+   "oracle": 197
+  },
+  {
+   "id": "A169",
+   "file": "app/common.py",
+   "line": 1000,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 145,
+   "stored_relation_requests": 1210,
+   "oracle": 145
+  },
+  {
+   "id": "A170",
+   "file": "app/common.py",
+   "line": 1000,
+   "operator": "ror",
+   "change": "Eq -> NotEq",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 145,
+   "stored_relation_requests": 1210,
+   "oracle": 145
+  },
+  {
+   "id": "A171",
+   "file": "app/common.py",
+   "line": 1004,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 93,
+   "stored_relation_requests": 908,
+   "oracle": 93
+  },
+  {
+   "id": "A172",
+   "file": "app/common.py",
+   "line": 1009,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 93,
+   "stored_relation_requests": 908,
+   "oracle": 93
+  },
+  {
+   "id": "A173",
+   "file": "app/common.py",
+   "line": 1013,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 93,
+   "stored_relation_requests": 908,
+   "oracle": 93
+  },
+  {
+   "id": "A174",
+   "file": "app/common.py",
+   "line": 1019,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A175",
+   "file": "app/common.py",
+   "line": 1004,
+   "operator": "lcr",
+   "change": "Or -> And",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A176",
+   "file": "app/common.py",
+   "line": 1009,
+   "operator": "lcr",
+   "change": "Or -> And",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A177",
+   "file": "app/common.py",
+   "line": 1013,
+   "operator": "ror",
+   "change": "Gt -> GtE",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A178",
+   "file": "app/common.py",
+   "line": 1019,
+   "operator": "ror",
+   "change": "Eq -> NotEq",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A179",
+   "file": "app/common.py",
+   "line": 1023,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A180",
+   "file": "app/common.py",
+   "line": 1028,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A181",
+   "file": "app/common.py",
+   "line": 1032,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A182",
+   "file": "app/common.py",
+   "line": 1004,
+   "operator": "ror",
+   "change": "NotEq -> Eq",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 93,
+   "stored_relation_requests": 908,
+   "oracle": 93
+  },
+  {
+   "id": "A183",
+   "file": "app/common.py",
+   "line": 1004,
+   "operator": "ror",
+   "change": "NotEq -> Eq",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 93,
+   "stored_relation_requests": 908,
+   "oracle": 93
+  },
+  {
+   "id": "A184",
+   "file": "app/common.py",
+   "line": 1009,
+   "operator": "ror",
+   "change": "NotEq -> Eq",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 93,
+   "stored_relation_requests": 908,
+   "oracle": 93
+  },
+  {
+   "id": "A185",
+   "file": "app/common.py",
+   "line": 1009,
+   "operator": "ror",
+   "change": "NotEq -> Eq",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 93,
+   "stored_relation_requests": 908,
+   "oracle": 93
+  },
+  {
+   "id": "A186",
+   "file": "app/common.py",
+   "line": 1023,
+   "operator": "lcr",
+   "change": "Or -> And",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A187",
+   "file": "app/common.py",
+   "line": 1028,
+   "operator": "lcr",
+   "change": "Or -> And",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A188",
+   "file": "app/common.py",
+   "line": 1032,
+   "operator": "ror",
+   "change": "Gt -> GtE",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A189",
+   "file": "app/common.py",
+   "line": 1004,
+   "operator": "const+",
+   "change": "1 -> 2",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 93,
+   "stored_relation_requests": 908,
+   "oracle": 93
+  },
+  {
+   "id": "A190",
+   "file": "app/common.py",
+   "line": 1004,
+   "operator": "const-",
+   "change": "1 -> 0",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 93,
+   "stored_relation_requests": 908,
+   "oracle": 93
+  },
+  {
+   "id": "A191",
+   "file": "app/common.py",
+   "line": 1007,
+   "operator": "const+",
+   "change": "1 -> 2",
+   "relations": [],
+   "stored_panel": 93,
+   "stored_relation_requests": 908,
+   "oracle": 93
+  },
+  {
+   "id": "A192",
+   "file": "app/common.py",
+   "line": 1007,
+   "operator": "const-",
+   "change": "1 -> 0",
+   "relations": [],
+   "stored_panel": 93,
+   "stored_relation_requests": 908,
+   "oracle": 93
+  },
+  {
+   "id": "A193",
+   "file": "app/common.py",
+   "line": 1009,
+   "operator": "const+",
+   "change": "1 -> 2",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 93,
+   "stored_relation_requests": 908,
+   "oracle": 93
+  },
+  {
+   "id": "A194",
+   "file": "app/common.py",
+   "line": 1009,
+   "operator": "const-",
+   "change": "1 -> 0",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 93,
+   "stored_relation_requests": 908,
+   "oracle": 93
+  },
+  {
+   "id": "A195",
+   "file": "app/common.py",
+   "line": 1012,
+   "operator": "const+",
+   "change": "1 -> 2",
+   "relations": [],
+   "stored_panel": 93,
+   "stored_relation_requests": 908,
+   "oracle": 93
+  },
+  {
+   "id": "A196",
+   "file": "app/common.py",
+   "line": 1012,
+   "operator": "const-",
+   "change": "1 -> 0",
+   "relations": [],
+   "stored_panel": 93,
+   "stored_relation_requests": 908,
+   "oracle": 93
+  },
+  {
+   "id": "A197",
+   "file": "app/common.py",
+   "line": 1023,
+   "operator": "ror",
+   "change": "NotEq -> Eq",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A198",
+   "file": "app/common.py",
+   "line": 1023,
+   "operator": "ror",
+   "change": "NotEq -> Eq",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A199",
+   "file": "app/common.py",
+   "line": 1028,
+   "operator": "ror",
+   "change": "NotEq -> Eq",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A200",
+   "file": "app/common.py",
+   "line": 1028,
+   "operator": "ror",
+   "change": "NotEq -> Eq",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A201",
+   "file": "app/common.py",
+   "line": 1004,
+   "operator": "const+",
+   "change": "0 -> 1",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 93,
+   "stored_relation_requests": 908,
+   "oracle": 93
+  },
+  {
+   "id": "A202",
+   "file": "app/common.py",
+   "line": 1004,
+   "operator": "const-",
+   "change": "0 -> -1",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 93,
+   "stored_relation_requests": 908,
+   "oracle": 93
+  },
+  {
+   "id": "A203",
+   "file": "app/common.py",
+   "line": 1007,
+   "operator": "const+",
+   "change": "0 -> 1",
+   "relations": [],
+   "stored_panel": 93,
+   "stored_relation_requests": 908,
+   "oracle": 93
+  },
+  {
+   "id": "A204",
+   "file": "app/common.py",
+   "line": 1007,
+   "operator": "const-",
+   "change": "0 -> -1",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A205",
+   "file": "app/common.py",
+   "line": 1009,
+   "operator": "const+",
+   "change": "0 -> 1",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 93,
+   "stored_relation_requests": 908,
+   "oracle": 93
+  },
+  {
+   "id": "A206",
+   "file": "app/common.py",
+   "line": 1009,
+   "operator": "const-",
+   "change": "0 -> -1",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 93,
+   "stored_relation_requests": 908,
+   "oracle": 93
+  },
+  {
+   "id": "A207",
+   "file": "app/common.py",
+   "line": 1012,
+   "operator": "const+",
+   "change": "0 -> 1",
+   "relations": [],
+   "stored_panel": 93,
+   "stored_relation_requests": 908,
+   "oracle": 93
+  },
+  {
+   "id": "A208",
+   "file": "app/common.py",
+   "line": 1012,
+   "operator": "const-",
+   "change": "0 -> -1",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A209",
+   "file": "app/common.py",
+   "line": 1023,
+   "operator": "const+",
+   "change": "1 -> 2",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A210",
+   "file": "app/common.py",
+   "line": 1023,
+   "operator": "const-",
+   "change": "1 -> 0",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A211",
+   "file": "app/common.py",
+   "line": 1026,
+   "operator": "const+",
+   "change": "1 -> 2",
+   "relations": [],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A212",
+   "file": "app/common.py",
+   "line": 1026,
+   "operator": "const-",
+   "change": "1 -> 0",
+   "relations": [],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A213",
+   "file": "app/common.py",
+   "line": 1028,
+   "operator": "const+",
+   "change": "1 -> 2",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A214",
+   "file": "app/common.py",
+   "line": 1028,
+   "operator": "const-",
+   "change": "1 -> 0",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A215",
+   "file": "app/common.py",
+   "line": 1031,
+   "operator": "const+",
+   "change": "1 -> 2",
+   "relations": [],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A216",
+   "file": "app/common.py",
+   "line": 1031,
+   "operator": "const-",
+   "change": "1 -> 0",
+   "relations": [],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A217",
+   "file": "app/common.py",
+   "line": 1004,
+   "operator": "const+",
+   "change": "0 -> 1",
+   "relations": [],
+   "stored_panel": 93,
+   "stored_relation_requests": 908,
+   "oracle": 93
+  },
+  {
+   "id": "A218",
+   "file": "app/common.py",
+   "line": 1004,
+   "operator": "const-",
+   "change": "0 -> -1",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A219",
+   "file": "app/common.py",
+   "line": 1009,
+   "operator": "const+",
+   "change": "0 -> 1",
+   "relations": [],
+   "stored_panel": 93,
+   "stored_relation_requests": 908,
+   "oracle": 93
+  },
+  {
+   "id": "A220",
+   "file": "app/common.py",
+   "line": 1009,
+   "operator": "const-",
+   "change": "0 -> -1",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A221",
+   "file": "app/common.py",
+   "line": 1023,
+   "operator": "const+",
+   "change": "0 -> 1",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A222",
+   "file": "app/common.py",
+   "line": 1023,
+   "operator": "const-",
+   "change": "0 -> -1",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A223",
+   "file": "app/common.py",
+   "line": 1026,
+   "operator": "const+",
+   "change": "0 -> 1",
+   "relations": [],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A224",
+   "file": "app/common.py",
+   "line": 1026,
+   "operator": "const-",
+   "change": "0 -> -1",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A225",
+   "file": "app/common.py",
+   "line": 1028,
+   "operator": "const+",
+   "change": "0 -> 1",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A226",
+   "file": "app/common.py",
+   "line": 1028,
+   "operator": "const-",
+   "change": "0 -> -1",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A227",
+   "file": "app/common.py",
+   "line": 1031,
+   "operator": "const+",
+   "change": "0 -> 1",
+   "relations": [],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A228",
+   "file": "app/common.py",
+   "line": 1031,
+   "operator": "const-",
+   "change": "0 -> -1",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A229",
+   "file": "app/common.py",
+   "line": 1023,
+   "operator": "const+",
+   "change": "0 -> 1",
+   "relations": [],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A230",
+   "file": "app/common.py",
+   "line": 1023,
+   "operator": "const-",
+   "change": "0 -> -1",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A231",
+   "file": "app/common.py",
+   "line": 1028,
+   "operator": "const+",
+   "change": "0 -> 1",
+   "relations": [],
+   "stored_panel": 104,
+   "stored_relation_requests": 665,
+   "oracle": 104
+  },
+  {
+   "id": "A232",
+   "file": "app/common.py",
+   "line": 1028,
+   "operator": "const-",
+   "change": "0 -> -1",
+   "relations": [],
+   "stored_panel": 0,
+   "stored_relation_requests": 0,
+   "oracle": 0
+  },
+  {
+   "id": "A233",
+   "file": "app/common.py",
+   "line": 1043,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 300,
+   "stored_relation_requests": 3032,
+   "oracle": 300
+  },
+  {
+   "id": "A234",
+   "file": "app/common.py",
+   "line": 1044,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR02-subrange",
+    "MR03-build-equivalence",
+    "MR10-point-range",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR23-structural-build",
+    "MR34-span",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 173,
+   "stored_relation_requests": 2242,
+   "oracle": 173
+  },
+  {
+   "id": "A235",
+   "file": "app/common.py",
+   "line": 1044,
+   "operator": "ror",
+   "change": "Eq -> NotEq",
+   "relations": [
+    "MR02-subrange",
+    "MR03-build-equivalence",
+    "MR10-point-range",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR23-structural-build",
+    "MR34-span",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 173,
+   "stored_relation_requests": 2242,
+   "oracle": 173
+  },
+  {
+   "id": "A236",
+   "file": "app/common.py",
+   "line": 1041,
+   "operator": "mongo",
+   "change": "$or -> $and",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR18-subsuming-in-intersecting",
+    "MR19-intersecting-monotone",
+    "MR20-subsuming-antitone",
+    "MR21-intersecting-partition",
+    "MR22-simple-and-structural-disjoint",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 300,
+   "stored_relation_requests": 2972,
+   "oracle": 300
+  },
+  {
+   "id": "A237",
+   "file": "app/common.py",
+   "line": 1041,
+   "operator": "mongo",
+   "change": "$eq -> $ne",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 162,
+   "stored_relation_requests": 2020,
+   "oracle": 162
+  },
+  {
+   "id": "A238",
+   "file": "app/common.py",
+   "line": 1041,
+   "operator": "mongo",
+   "change": "$eq -> $ne",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 156,
+   "stored_relation_requests": 1890,
+   "oracle": 156
+  },
+  {
+   "id": "A239",
+   "file": "app/common.py",
+   "line": 1055,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 173,
+   "stored_relation_requests": 2079,
+   "oracle": 0
+  },
+  {
+   "id": "A240",
+   "file": "app/common.py",
+   "line": 1056,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR02-subrange",
+    "MR10-point-range",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR34-span",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 173,
+   "stored_relation_requests": 2079,
+   "oracle": 0
+  },
+  {
+   "id": "A241",
+   "file": "app/common.py",
+   "line": 1058,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [],
+   "stored_panel": 74,
+   "stored_relation_requests": 935,
+   "oracle": 0
+  },
+  {
+   "id": "A242",
+   "file": "app/common.py",
+   "line": 1056,
+   "operator": "ror",
+   "change": "Eq -> NotEq",
+   "relations": [
+    "MR02-subrange",
+    "MR10-point-range",
+    "MR11-point-other-build",
+    "MR12-wrong-build-number",
+    "MR34-span",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 173,
+   "stored_relation_requests": 2079,
+   "oracle": 0
+  },
+  {
+   "id": "A243",
+   "file": "app/common.py",
+   "line": 1058,
+   "operator": "ror",
+   "change": "Eq -> NotEq",
+   "relations": [],
+   "stored_panel": 74,
+   "stored_relation_requests": 935,
+   "oracle": 0
+  },
+  {
+   "id": "A244",
+   "file": "app/common.py",
+   "line": 1053,
+   "operator": "mongo",
+   "change": "$eq -> $ne",
+   "relations": [
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 173,
+   "stored_relation_requests": 2079,
+   "oracle": 0
+  },
+  {
+   "id": "A245",
+   "file": "app/common.py",
+   "line": 1065,
+   "operator": "neg",
+   "change": "condition negated",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 96,
+   "stored_relation_requests": 868,
+   "oracle": 96
+  },
+  {
+   "id": "A246",
+   "file": "app/common.py",
+   "line": 1065,
+   "operator": "ror",
+   "change": "Eq -> NotEq",
+   "relations": [
+    "MR03-build-equivalence",
+    "MR11-point-other-build",
+    "MR23-structural-build",
+    "MR35-returned-variant-overlaps"
+   ],
+   "stored_panel": 96,
+   "stored_relation_requests": 868,
+   "oracle": 96
+  }
+ ]
+}

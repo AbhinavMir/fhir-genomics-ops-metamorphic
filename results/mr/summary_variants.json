@@ -1,0 +1,63 @@
+{
+ "MR01-partition": {
+  "pass": 88
+ },
+ "MR02-subrange": {
+  "pass": 40
+ },
+ "MR03-build-equivalence": {
+  "fail": 14,
+  "pass": 26
+ },
+ "MR04-multi-range": {
+  "pass": 80
+ },
+ "MR05-presence-flag": {
+  "pass": 40
+ },
+ "MR06a-test-id-union": {
+  "pass": 40
+ },
+ "MR06b-source-class": {
+  "pass": 40
+ },
+ "MR06c-date-split": {
+  "fail": 24,
+  "pass": 16
+ },
+ "MR07-specific-by-spdi": {
+  "pass": 45
+ },
+ "MR08-hgvs-equals-spdi": {
+  "pass": 45
+ },
+ "MR09-changed-allele-absent": {
+  "pass": 45
+ },
+ "MR10-point-range": {
+  "pass": 45
+ },
+ "MR11-point-other-build": {
+  "pass": 45
+ },
+ "MR12-wrong-build-number": {
+  "fail": 45
+ },
+ "MR13a-whitespace": {
+  "pass": 40
+ },
+ "MR13b-lowercase-accession": {
+  "fail": 40
+ },
+ "MR14-repeat": {
+  "pass": 40
+ },
+ "MR34-span": {
+  "fail": 7,
+  "pass": 2
+ },
+ "MR35-returned-variant-overlaps": {
+  "fail": 21,
+  "pass": 139
+ }
+}

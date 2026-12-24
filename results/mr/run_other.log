@@ -1,0 +1,23 @@
+done structural sent 76
+done haplotypes sent 194
+done population sent 303
+done phenotype sent 447
+MR15-phenotype-partition {'pass': 36}
+MR16-phenotype-build {'pass': 36}
+MR17-phenotype-variants-in-range {'pass': 36}
+MR18-subsuming-in-intersecting {'inconclusive': 1, 'pass': 8}
+MR19-intersecting-monotone {'inconclusive': 1, 'pass': 8}
+MR20-subsuming-antitone {'pass': 9}
+MR21-intersecting-partition {'inconclusive': 1, 'pass': 8}
+MR22-simple-and-structural-disjoint {'inconclusive': 1, 'pass': 8}
+MR23-structural-build {'fail': 1, 'pass': 13}
+MR24-multi-gene {'inconclusive': 1, 'pass': 6}
+MR25-haplotype-round-trip {'pass': 24}
+MR26-gene-symbol-equals-code {'pass': 24}
+MR27-subject-in-population {'pass': 16}
+MR28-numerator-equals-list {'pass': 16}
+MR29-list-flag-keeps-counts {'pass': 16}
+MR30-listed-patient-has-variant {'pass': 13}
+MR31-unlisted-patient-lacks-variant {'pass': 16}
+MR32-population-hgvs-equals-spdi {'pass': 16}
+MR33-group-restricts {'pass': 32}

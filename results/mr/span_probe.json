@@ -1,0 +1,68 @@
+[
+ {
+  "subject": "NA19190",
+  "spdi": "NC_000007.13:55277100:AAA:AA",
+  "span": 3,
+  "found_at_offsets": [
+   -1,
+   0
+  ],
+  "probed_offsets": [
+   -2,
+   4
+  ]
+ },
+ {
+  "subject": "NA19190",
+  "spdi": "NC_000007.13:55249133:CCC:CC",
+  "span": 3,
+  "found_at_offsets": [
+   -1,
+   0
+  ],
+  "probed_offsets": [
+   -2,
+   4
+  ]
+ },
+ {
+  "subject": "NB6TK329",
+  "spdi": "NC_000001.11:55052517:CCCCCCCC:CCCCCCC",
+  "span": 8,
+  "found_at_offsets": [
+   -1,
+   0
+  ],
+  "probed_offsets": [
+   -2,
+   9
+  ]
+ },
+ {
+  "subject": "HG02657",
+  "spdi": "NC_000010.10:89727489:TTATTATT:TTATT",
+  "span": 8,
+  "found_at_offsets": [
+   -1,
+   0,
+   1,
+   2
+  ],
+  "probed_offsets": [
+   -2,
+   9
+  ]
+ },
+ {
+  "subject": "NA19190",
+  "spdi": "NC_000003.11:38589666:CCCTCCT:CCCTCCTTTTTCCTACTCTCTTCTCCCCTCCT",
+  "span": 7,
+  "found_at_offsets": [
+   -1
+  ],
+  "probed_offsets": [
+   -2,
+   8
+  ]
+ }
+]

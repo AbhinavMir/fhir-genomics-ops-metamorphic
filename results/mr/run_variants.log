@@ -1,0 +1,60 @@
+genes: 20
+1 40 HG02657 LDLR sent 2
+2 40 HCC1143 MLH1 sent 4
+3 40 HCC1143 BRCA2 sent 6
+4 40 NA19238 LDLR sent 8
+5 40 NA19240 MLH1 sent 10
+6 40 NA19190 EGFR sent 16
+7 40 huC30902 LMNA sent 18
+8 40 L2345 PCSK9 sent 20
+9 40 NA18871 BRCA2 sent 24
+10 40 NB6TK329 LMNA sent 26
+11 40 NA19210 CYP2C19 sent 28
+12 40 huC30902 CFTR sent 30
+13 40 CA12345 PTEN sent 32
+14 40 NB6TK329 PCSK9 sent 38
+15 40 HG02657 PTEN sent 42
+16 40 NA19238 RB1 sent 46
+17 40 NA19210 MLH1 sent 48
+18 40 NB6TK329 BRCA1 sent 52
+19 40 NA19239 SCN5A sent 56
+20 40 NA19240 TP53 sent 58
+21 40 NA18871 RYR1 sent 60
+22 40 CA12345 APOB sent 62
+23 40 NA19210 APC sent 64
+24 40 NA19238 PCSK9 sent 66
+25 40 NA19190 SCN5A sent 70
+26 40 NA18499 BRCA2 sent 72
+27 40 L2345 MSH2 sent 74
+28 40 CA12345 BRCA2 sent 76
+29 40 NA19239 BRCA2 sent 82
+30 40 NB6TK329 MLH1 sent 86
+31 40 huC30902 RB1 sent 88
+32 40 NA18498 BRCA2 sent 90
+33 40 NA18870 RYR1 sent 92
+34 40 HG02657 LMNA sent 94
+35 40 NA19210 TP53 sent 96
+36 40 HG00406 BRCA1 sent 98
+37 40 NA19210 PCSK9 sent 100
+38 40 NB6TK329 PTEN sent 104
+39 40 CA12345 APC sent 106
+40 40 NA19240 EGFR sent 108
+MR01-partition {'pass': 88}
+MR02-subrange {'pass': 40}
+MR03-build-equivalence {'fail': 14, 'pass': 26}
+MR04-multi-range {'pass': 80}
+MR05-presence-flag {'pass': 40}
+MR06a-test-id-union {'pass': 40}
+MR06b-source-class {'pass': 40}
+MR06c-date-split {'fail': 24, 'pass': 16}
+MR07-specific-by-spdi {'pass': 45}
+MR08-hgvs-equals-spdi {'pass': 45}
+MR09-changed-allele-absent {'pass': 45}
+MR10-point-range {'pass': 45}
+MR11-point-other-build {'pass': 45}
+MR12-wrong-build-number {'fail': 45}
+MR13a-whitespace {'pass': 40}
+MR13b-lowercase-accession {'fail': 40}
+MR14-repeat {'pass': 40}
+MR34-span {'fail': 12, 'pass': 3}
+MR35-returned-variant-overlaps {'fail': 21, 'pass': 139}
